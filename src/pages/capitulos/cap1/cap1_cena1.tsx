@@ -2,6 +2,7 @@ import React, { useEffect } from "react";
 import { Link } from "react-router-dom";
 import Header from "../../../components/header";
 import type { SceneBlock } from "../../../data/scene_types";
+import { SceneNav } from "../scene_nav";
 import { CAP1_CENA1_DATA, CAP1_DATA } from "./cap1_data";
 import "../cena.css";
 
@@ -94,6 +95,11 @@ export function Cap1Cena1(): React.JSX.Element {
                         );
                     })}
                 </section>
+
+                <SceneNav
+                    prevScene={CAP1_CENA1_DATA.prevScene}
+                    nextScene={CAP1_CENA1_DATA.nextScene}
+                />
             </div>
         </main>
     );
