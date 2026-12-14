@@ -1,0 +1,106 @@
+.chapters-page {
+    min-height: 100vh;
+    background-color: #090b10;
+    color: #e6e9f2;
+}
+
+.chapters-container {
+    max-width: 880px;
+    margin: 0 auto;
+    padding: 32px 20px 72px;
+}
+
+.chapters-topbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 24px;
+}
+
+.chapters-back-link {
+    color: #9fb3d9;
+    text-decoration: none;
+    font-size: 0.95rem;
+}
+
+.chapters-back-link:hover {
+    text-decoration: underline;
+}
+
+.chapters-badge {
+    font-size: 0.8rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #8ea6d8;
+}
+
+.chapters-title {
+    font-size: clamp(1.8rem, 4vw, 2.5rem);
+    margin: 0 0 8px;
+}
+
+.chapters-subtitle {
+    margin: 0 0 32px;
+    color: #9aa7c4;
+    font-size: 1rem;
+}
+
+.chapters-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+}
+
+.chapter-card {
+    background-color: #111520;
+    border: 1px solid #22293d;
+    border-radius: 12px;
+    padding: 22px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.chapter-card-number {
+    font-size: 0.8rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: #7ea1e6;
+}
+
+.chapter-card-title {
+    margin: 0;
+    font-size: 1.3rem;
+    color: #f3f6fc;
+}
+
+.chapter-card-summary {
+    margin: 0;
+    color: #aeb8cf;
+    font-size: 0.96rem;
+    line-height: 1.55;
+    flex: 1;
+}
+
+.chapter-card-action {
+    align-self: flex-start;
+    margin-top: 6px;
+    padding: 10px 16px;
+    border-radius: 8px;
+    background-color: #1d2b4a;
+    color: #e9f0ff;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.92rem;
+}
+
+.chapter-card-action:hover {
+    background-color: #273961;
+}
+
+.chapter-card-locked {
+    font-size: 0.88rem;
+    color: #6f7b96;
+}
