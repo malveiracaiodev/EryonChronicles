@@ -1,45 +1,56 @@
 import React, { useEffect, useState } from "react";
+import { useNavigate } from "react-router-dom";
 import backgroundVideo from "../assets/background.mp4";
 import "./Hero.css";
 
 const LAST_CHAPTER_KEY = "eryon_last_chapter";
-const FALLBACK_ROUTE = "#/capitulos";
+const FALLBACK_ROUTE = "/capitulos";
 
-function normalizeHashRoute(rawRoute: string | null): string {
+function normalizeRouterPath(rawRoute: string | null): string {
     if (!rawRoute) {
         return FALLBACK_ROUTE;
     }
 
-    const trimmed = rawRoute.trim();
-    if (!trimmed) {
+    let cleaned = rawRoute.trim();
+    if (!cleaned) {
         return FALLBACK_ROUTE;
     }
 
-    if (trimmed.startsWith("#/")) {
-        return trimmed;
+    if (cleaned.startsWith("#")) {
+        cleaned = cleaned.slice(1);
     }
 
-    if (trimmed.startsWith("#")) {
-        const withoutHash = trimmed.slice(1);
-        return withoutHash.startsWith("/")
-            ? `#${withoutHash}`
-            : `#/${withoutHash}`;
+    if (!cleaned.startsWith("/")) {
+        cleaned = `/${cleaned}`;
     }
 
-    return trimmed.startsWith("/") ? `#${trimmed}` : `#/${trimmed}`;
+    return cleaned || FALLBACK_ROUTE;
 }
 
 export function Hero(): React.JSX.Element {
-    const [continueHref, setContinueHref] = useState<string>(FALLBACK_ROUTE);
+    const navigate = useNavigate();
+    const [continueRoute, setContinueRoute] = useState<string>(FALLBACK_ROUTE);
 
     useEffect(() => {
         try {
             const savedRoute = window.localStorage.getItem(LAST_CHAPTER_KEY);
-            setContinueHref(normalizeHashRoute(savedRoute));
+            setContinueRoute(normalizeRouterPath(savedRoute));
         } catch {
-            setContinueHref(FALLBACK_ROUTE);
+            setContinueRoute(FALLBACK_ROUTE);
         }
     }, []);
+
+    const handleContinueClick = (event: React.MouseEvent<HTMLButtonElement>) => {
+        event.preventDefault();
+        navigate(continueRoute);
+    };
+
+    const handleExploreChaptersClick = (
+        event: React.MouseEvent<HTMLButtonElement>
+    ) => {
+        event.preventDefault();
+        navigate("/capitulos");
+    };
 
     return (
         <section className="hero">
@@ -56,13 +67,21 @@ export function Hero(): React.JSX.Element {
 
             <div className="hero-content">
                 <div className="hero-actions">
-                    <a className="hero-btn hero-btn-primary" href={continueHref}>
+                    <button
+                        type="button"
+                        className="hero-btn hero-btn-primary"
+                        onClick={handleContinueClick}
+                    >
                         Continuar de onde parou
-                    </a>
+                    </button>
 
-                    <a className="hero-btn hero-btn-secondary" href="#/capitulos">
+                    <button
+                        type="button"
+                        className="hero-btn hero-btn-secondary"
+                        onClick={handleExploreChaptersClick}
+                    >
                         Explorar capítulos
-                    </a>
+                    </button>
                 </div>
             </div>
         </section>
