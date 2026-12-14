@@ -1,0 +1,13 @@
+.site-header {
+    width: 100%;
+    background-color: #0b0d13;
+    line-height: 0;
+}
+
+.site-header-banner {
+    width: 100%;
+    height: auto;
+    max-height: 260px;
+    object-fit: cover;
+    display: block;
+}
