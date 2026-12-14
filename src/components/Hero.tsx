@@ -1,6 +1,5 @@
 import React, { useEffect, useState } from "react";
 import backgroundVideo from "../assets/background.mp4";
-import headerBanner from "../assets/header.png";
 import "./Hero.css";
 
 const LAST_CHAPTER_KEY = "eryon_last_chapter";
@@ -34,11 +33,7 @@ export function Hero(): React.JSX.Element {
             <div className="hero-overlay" />
 
             <div className="hero-content">
-                <img
-                    className="hero-banner"
-                    src={headerBanner}
-                    alt="Eryon Chronicles"
-                />
+                
 
                 <div className="hero-actions">
                     <a className="hero-btn hero-btn-primary" href={continueHref}>
