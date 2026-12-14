@@ -1,5 +1,5 @@
 import React from "react";
-import headerBanner from "../assets/Header.png";
+import headerBanner from "../assets/header.png";
 import "./header.css";
 
 export function Header(): React.JSX.Element {
