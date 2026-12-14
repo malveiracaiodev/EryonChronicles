@@ -1,6 +1,7 @@
 import React, { useEffect } from "react";
 import { Link } from "react-router-dom";
 import Header from "../../../components/header";
+import type { SceneBlock } from "../../../data/scene_types";
 import { CAP1_CENA1_DATA, CAP1_DATA } from "./cap1_data";
 import "../cena.css";
 
@@ -8,6 +9,7 @@ const LAST_CHAPTER_STORAGE_KEY = "eryon_last_chapter";
 
 export function Cap1Cena1(): React.JSX.Element {
     const chapterHeaderLabel = `Capítulo ${CAP1_DATA.number} • ${CAP1_DATA.title}`;
+    const blocks: SceneBlock[] = CAP1_CENA1_DATA.blocks ?? [];
 
     useEffect(() => {
         try {
@@ -39,32 +41,59 @@ export function Cap1Cena1(): React.JSX.Element {
                     <h1 className="cena-title">{CAP1_CENA1_DATA.sceneTitle}</h1>
                 </header>
 
-                <section className="cena-text-block" aria-label="Texto da cena 1">
-                    {CAP1_CENA1_DATA.paragraphs.map((paragraph, idx) => (
-                        <p key={`cap1-cena1-p-${idx}`} className="cena-paragraph">
-                            {paragraph}
-                        </p>
-                    ))}
-                </section>
+                <section className="cena-blocks" aria-label="Conteúdo da cena 1">
+                    {blocks.map((block: SceneBlock) => {
+                        if (block.type === "text") {
+                            return (
+                                <div key={block.id} className="cena-text-block">
+                                    {block.paragraphs.map((paragraph: string, idx: number) => (
+                                        <p
+                                            key={`${block.id}-p-${idx}`}
+                                            className="cena-paragraph"
+                                        >
+                                            {paragraph}
+                                        </p>
+                                    ))}
+                                </div>
+                            );
+                        }
 
-                <figure className="cena-video-block">
-                    {CAP1_CENA1_DATA.videoSrc ? (
-                        <video
-                            className="cena-video"
-                            src={CAP1_CENA1_DATA.videoSrc}
-                            controls
-                            playsInline
-                            preload="metadata"
-                        />
-                    ) : (
-                        <div className="cena-video-placeholder">
-                            <p>Animação de {CAP1_CENA1_DATA.sceneCode} pronta para ser inserida.</p>
-                        </div>
-                    )}
-                    <figcaption className="cena-caption">
-                        {CAP1_CENA1_DATA.videoCaption}
-                    </figcaption>
-                </figure>
+                        return (
+                            <figure key={block.id} className="cena-video-block">
+                                <div className="cena-video-header">
+                                    <span className="cena-scene-badge">
+                                        {block.sceneLabel}
+                                    </span>
+                                    <h2 className="cena-scene-title">
+                                        {block.title}
+                                    </h2>
+                                </div>
+
+                                {block.src ? (
+                                    <video
+                                        className="cena-video"
+                                        src={block.src}
+                                        controls
+                                        playsInline
+                                        preload="metadata"
+                                    />
+                                ) : (
+                                    <div className="cena-video-placeholder">
+                                        <p>
+                                            Animação de {block.sceneLabel} pronta para ser inserida.
+                                        </p>
+                                    </div>
+                                )}
+
+                                {block.caption && (
+                                    <figcaption className="cena-caption">
+                                        {block.caption}
+                                    </figcaption>
+                                )}
+                            </figure>
+                        );
+                    })}
+                </section>
             </div>
         </main>
     );
