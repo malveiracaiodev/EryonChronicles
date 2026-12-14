@@ -1,9 +1,8 @@
-import { useState } from "react";
+import React, { useState } from "react";
 import { Link, NavLink } from "react-router-dom";
-
 import "./navbar.css";
 
-export default function Navbar() {
+export function Navbar(): React.JSX.Element {
     const [menuOpen, setMenuOpen] = useState(false);
 
     function closeMenu() {
@@ -33,9 +32,7 @@ export default function Navbar() {
                         menuOpen ? "is-open" : ""
                     }`}
                     onClick={() => setMenuOpen((open) => !open)}
-                    aria-label={
-                        menuOpen ? "Fechar menu" : "Abrir menu"
-                    }
+                    aria-label={menuOpen ? "Fechar menu" : "Abrir menu"}
                     aria-expanded={menuOpen}
                     aria-controls="navbar-navigation"
                 >
@@ -55,9 +52,7 @@ export default function Navbar() {
                         to="/"
                         end
                         className={({ isActive }) =>
-                            `navbar-link ${
-                                isActive ? "active" : ""
-                            }`
+                            `navbar-link ${isActive ? "active" : ""}`
                         }
                         onClick={closeMenu}
                     >
@@ -67,9 +62,7 @@ export default function Navbar() {
                     <NavLink
                         to="/capitulos"
                         className={({ isActive }) =>
-                            `navbar-link ${
-                                isActive ? "active" : ""
-                            }`
+                            `navbar-link ${isActive ? "active" : ""}`
                         }
                         onClick={closeMenu}
                     >
@@ -80,3 +73,5 @@ export default function Navbar() {
         </header>
     );
 }
+
+export default Navbar;
