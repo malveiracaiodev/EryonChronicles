@@ -1,6 +1,6 @@
 import { HashRouter, Route, Routes } from "react-router-dom";
 import Home from "./pages/home";
-import ChaptersPage from "./pages/capitulos/chapters_page";
+import ChaptersPage from "../pages/capitulos/chapters_page";
 import Cap1Cena1 from "./pages/capitulos/cap1/cap1_cena1";
 
 export function App() {
