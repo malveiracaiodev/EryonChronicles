@@ -129,7 +129,12 @@ export const CAP1_DATA: ChapterData = {
             videoSrc:
                 "https://github.com/malveiracaiodev/EryonChronicles/releases/download/Cap1Videos/cap1cena1video1.mp4",
             videoCaption: "Cena 1 — Animação inicial do Capítulo 1.",
-            blocks: cap1Cena1Blocks
+            blocks: cap1Cena1Blocks,
+            prevScene: null,
+            nextScene: {
+                label: "Cena 2 • A resposta do oceano",
+                route: "/capitulos/cap1/cena2"
+            }
         },
         {
             id: "cena2",
@@ -142,7 +147,12 @@ export const CAP1_DATA: ChapterData = {
             videoSrc:
                 "https://github.com/malveiracaiodev/EryonChronicles/releases/download/Cap1Videos/cap1cena2video1.mp4",
             videoCaption: "Cena 2 — Vídeo 1.",
-            blocks: cap1Cena2Blocks
+            blocks: cap1Cena2Blocks,
+            prevScene: {
+                label: "Cena 1 • O Despertar nas Ruínas",
+                route: "/capitulos/cap1/cena1"
+            },
+            nextScene: null
         }
     ]
 };
