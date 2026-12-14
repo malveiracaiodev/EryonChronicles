@@ -1,7 +1,7 @@
 import React, { useState } from "react";
 import { Link } from "react-router-dom";
 import Navbar from "../../components/navbar";
-import "./chapters_page.css";
+import "./chapter_page.css";
 
 interface SceneItem {
     id: string;
