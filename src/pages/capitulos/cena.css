@@ -74,9 +74,15 @@
     line-height: 1.2;
 }
 
+.cena-blocks {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+
 .cena-text-block {
     max-width: 68ch;
-    margin-bottom: 32px;
+    margin-bottom: 0;
 }
 
 .cena-paragraph {
@@ -96,6 +102,31 @@
     border-radius: 12px;
     background-color: #111520;
     border: 1px solid #22293d;
+}
+
+.cena-video-header {
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+    margin-bottom: 14px;
+    flex-wrap: wrap;
+}
+
+.cena-scene-badge {
+    font-size: 0.78rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    padding: 4px 9px;
+    border-radius: 6px;
+    background-color: #1a243b;
+    color: #9ec0ff;
+}
+
+.cena-scene-title {
+    margin: 0;
+    font-size: 1.05rem;
+    color: #f1f4fb;
 }
 
 .cena-video {
@@ -122,4 +153,80 @@
     margin-top: 10px;
     font-size: 0.88rem;
     color: #97a3bf;
+}
+
+.cena-footer-nav {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+    margin-top: 44px;
+    padding-top: 28px;
+    border-top: 1px solid #1e263b;
+}
+
+.cena-nav-btn {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding: 14px 16px;
+    border-radius: 12px;
+    text-decoration: none;
+    background: rgba(17, 21, 32, 0.9);
+    border: 1px solid rgba(45, 212, 191, 0.35);
+    color: #e6e9f2;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.3);
+    transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.15s ease;
+}
+
+.cena-nav-btn:hover {
+    background: rgba(20, 184, 166, 0.16);
+    border-color: #2dd4bf;
+    transform: translateY(-2px);
+    text-decoration: none;
+}
+
+.cena-nav-btn:active {
+    transform: translateY(0);
+}
+
+.cena-nav-btn--next {
+    text-align: right;
+    align-items: flex-end;
+    background: rgba(13, 148, 136, 0.14);
+    border-color: rgba(45, 212, 191, 0.55);
+}
+
+.cena-nav-direction {
+    font-size: 0.78rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: #5eead4;
+}
+
+.cena-nav-title {
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: #f1f4fb;
+}
+
+.cena-nav-spacer {
+    display: none;
+}
+
+@media (min-width: 600px) {
+    .cena-nav-spacer {
+        display: block;
+    }
+}
+
+@media (max-width: 599px) {
+    .cena-footer-nav {
+        grid-template-columns: 1fr;
+    }
+
+    .cena-nav-btn--next {
+        text-align: left;
+        align-items: flex-start;
+    }
 }
