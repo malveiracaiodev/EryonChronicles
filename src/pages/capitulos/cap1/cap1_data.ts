@@ -1,4 +1,4 @@
-import type { ChapterData, SceneBlock } from "../../../data/scene_types";
+import type { ChapterData, SceneBlock, SceneData } from "../../../data/scene_types";
 
 const cap1Cena1Blocks: SceneBlock[] = [
     {
@@ -95,6 +95,24 @@ const cap1Cena1Blocks: SceneBlock[] = [
     }
 ];
 
+const cap1Cena2Blocks: SceneBlock[] = [
+    {
+        id: "cap1-cena2-texto-1",
+        type: "text",
+        paragraphs: [
+            "Foi então que, através da cortina de chuva no horizonte, ele avistou uma sombra colossal no oceano. Um enorme navio de guerra, completamente imóvel, sendo apenas levado pela correnteza."
+        ]
+    },
+    {
+        id: "cap1-cena2-video-1",
+        type: "video",
+        sceneLabel: "Vídeo 1",
+        title: "A Resposta do Oceano",
+        src: "https://github.com/malveiracaiodev/EryonChronicles/releases/download/Cap1Videos/cap1cena2video1.mp4",
+        caption: "Cena 2 — Vídeo 1."
+    }
+];
+
 export const CAP1_DATA: ChapterData = {
     id: "cap1",
     number: 1,
@@ -112,8 +130,22 @@ export const CAP1_DATA: ChapterData = {
                 "https://github.com/malveiracaiodev/EryonChronicles/releases/download/Cap1Videos/cap1cena1video1.mp4",
             videoCaption: "Cena 1 — Animação inicial do Capítulo 1.",
             blocks: cap1Cena1Blocks
+        },
+        {
+            id: "cena2",
+            sceneCode: "cap1_cena2",
+            sceneLabel: "Cena 2",
+            sceneTitle: "A resposta do oceano",
+            paragraphs: cap1Cena2Blocks
+                .filter((b) => b.type === "text")
+                .flatMap((b) => b.paragraphs),
+            videoSrc:
+                "https://github.com/malveiracaiodev/EryonChronicles/releases/download/Cap1Videos/cap1cena2video1.mp4",
+            videoCaption: "Cena 2 — Vídeo 1.",
+            blocks: cap1Cena2Blocks
         }
     ]
 };
 
-export const CAP1_CENA1_DATA = CAP1_DATA.scenes[0];
+export const CAP1_CENA1_DATA: SceneData = CAP1_DATA.scenes[0];
+export const CAP1_CENA2_DATA: SceneData = CAP1_DATA.scenes[1];
