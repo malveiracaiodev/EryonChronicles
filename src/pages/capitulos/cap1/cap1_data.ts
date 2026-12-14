@@ -46,6 +46,37 @@ const cap1Cena1Blocks: SceneBlock[] = [
         title: "As Chamas Azuis",
         src: "https://github.com/malveiracaiodev/EryonChronicles/releases/download/Cap1Videos/cap1cena1video3.mp4",
         caption: "Cena 1 — Vídeo 3."
+    },
+    {
+        id: "cap1-cena1-texto-4",
+        type: "text",
+        paragraphs: [
+            "Intrigado, caminhou pelas ruas cobertas de raízes e destroços. Cada passo ecoava como se fosse o primeiro som em séculos. Ao chegar ao pé da montanha, notou que sua base era reta, como se o chão da cidade tivesse sido arrancado e empurrado para baixo por uma força colossal. Usando as vinhas que desciam pelas encostas, escalou até o topo."
+        ]
+    },
+    {
+        id: "cap1-cena1-video-4",
+        type: "video",
+        sceneLabel: "Vídeo 4",
+        title: "Escalando a Muralha da Cratera",
+        src: "https://github.com/malveiracaiodev/EryonChronicles/releases/download/Cap1Videos/cap1cena1video4.mp4",
+        caption: "Cena 1 — Vídeo 4."
+    },
+    {
+        id: "cap1-cena1-texto-5",
+        type: "text",
+        paragraphs: [
+            "Lá, o mundo se abriu diante de seus olhos: o oceano infinito se estendia até onde a vista alcançava. Ao olhar para trás, Caleb viu a cidade como uma imensa cratera redonda, separada do restante da terra. Um mundo dentro de outro mundo.",
+            "Seguindo adiante, seus passos o levaram até a costa. A praia estava coberta por embarcações abandonadas, carcaças de navios destruídos pelo tempo e pelas ondas. Em um pedaço de destroço, ele avistou um símbolo coberto por sujeira e ferrugem. Ao limpar a marca e vê-la claramente, uma estranha sensação de agonia e tristeza o atingiu. Ele não sabia o motivo, mas aquele aperto no peito acendeu uma vontade imensa de descobrir o que aquilo significava. Uma necessidade de recuperar sua memória."
+        ]
+    },
+    {
+        id: "cap1-cena1-video-5",
+        type: "video",
+        sceneLabel: "Vídeo 5",
+        title: "O Oceano e o Símbolo na Costa",
+        src: "https://github.com/malveiracaiodev/EryonChronicles/releases/download/Cap1Videos/cap1cena1video5.mp4",
+        caption: "Cena 1 — Vídeo 5."
     }
 ];
 
