@@ -1,7 +1,6 @@
 import React, { useEffect, useState } from "react";
 import backgroundVideo from "../assets/background.mp4";
-import headerBanner from "../assets/He
-header.png";
+import headerBanner from "../assets/header.png";
 import "./Hero.css";
 
 const LAST_CHAPTER_KEY = "eryon_last_chapter";
