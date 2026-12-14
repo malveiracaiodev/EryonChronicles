@@ -1,6 +1,6 @@
 import React from "react";
 import Header from "../components/header";
-import Hero from "../components/hero";
+import Hero from "../components/Hero";
 import "./home.css";
 
 export function Home(): React.JSX.Element {
