@@ -77,6 +77,21 @@ const cap1Cena1Blocks: SceneBlock[] = [
         title: "O Oceano e o Símbolo na Costa",
         src: "https://github.com/malveiracaiodev/EryonChronicles/releases/download/Cap1Videos/cap1cena1video5.mp4",
         caption: "Cena 1 — Vídeo 5."
+    },
+    {
+        id: "cap1-cena1-texto-6",
+        type: "text",
+        paragraphs: [
+            "Caminhando mais à frente na praia, ele viu um pequeno veleiro, ainda boiando, preso a algumas ferragens dos navios destruídos. O barco era pequeno, mas resistente o suficiente para uma viagem curta. Caleb removeu as ferragens, empurrou o veleiro para o mar e abriu as velas. O veleiro começou a navegar. Ao olhar para o horizonte, Caleb viu uma tempestade massiva se aproximando. Ele não tinha nada a perder. Continuou em frente. No oceano profundo, a tempestade desabou. As ondas ficaram mais fortes, mas o pequeno veleiro demonstrou uma resistência inacreditável, cortando a água firme, como se estivesse determinado a cumprir sua missão. A tempestade não dava trégua, mas Caleb recusava-se a recuar."
+        ]
+    },
+    {
+        id: "cap1-cena1-video-6",
+        type: "video",
+        sceneLabel: "Vídeo 6",
+        title: "A Tempestade no Oceano Profundo",
+        src: "https://github.com/malveiracaiodev/EryonChronicles/releases/download/Cap1Videos/cap1cena1video6.mp4",
+        caption: "Cena 1 — Vídeo 6."
     }
 ];
 
