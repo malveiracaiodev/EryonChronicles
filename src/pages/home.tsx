@@ -1,11 +1,13 @@
 import React from "react";
+import Navbar from "../components/navbar";
 import Header from "../components/header";
-import Hero from "../components/Hero";
+import Hero from "../components/hero";
 import "./home.css";
 
 export function Home(): React.JSX.Element {
     return (
         <main className="home-page">
+            <Navbar />
             <Header />
             <Hero />
 
