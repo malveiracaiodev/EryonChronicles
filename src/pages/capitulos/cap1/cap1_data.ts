@@ -107,9 +107,114 @@ const cap1Cena2Blocks: SceneBlock[] = [
         id: "cap1-cena2-video-1",
         type: "video",
         sceneLabel: "Vídeo 1",
-        title: "A Resposta do Oceano",
+        title: "A Sombra no Horizonte",
         src: "https://github.com/malveiracaiodev/EryonChronicles/releases/download/Cap1Videos/cap1cena2video1.mp4",
         caption: "Cena 2 — Vídeo 1."
+    },
+    {
+        id: "cap1-cena2-texto-2",
+        type: "text",
+        paragraphs: [
+            "Apreensivo, Caleb aproximou-se. Não havia sinal de movimento ou vida. Ele prendeu seu veleiro às correntes do grande navio e subiu a bordo."
+        ]
+    },
+    {
+        id: "cap1-cena2-video-2",
+        type: "video",
+        sceneLabel: "Vídeo 2",
+        title: "Subindo a Bordo",
+        src: "https://github.com/malveiracaiodev/EryonChronicles/releases/download/Cap1Videos/cap1cena2video2.mp4",
+        caption: "Cena 2 — Vídeo 2."
+    },
+    {
+        id: "cap1-cena2-texto-3",
+        type: "text",
+        paragraphs: [
+            "O convés estava completamente abandonado, exceto por uma coisa: um corpo jogado ao chão, próximo ao mastro principal. Caleb caminhou até ali, mas seus olhos travaram no alto. Entalhado no mastro, estava o mesmo símbolo que encontrara nas ferragens da ilha onde acordou. — Não pode ser coincidência... — resmungou."
+        ]
+    },
+    {
+        id: "cap1-cena2-video-3",
+        type: "video",
+        sceneLabel: "Vídeo 3",
+        title: "O Símbolo no Mastro",
+        src: "https://github.com/malveiracaiodev/EryonChronicles/releases/download/Cap1Videos/cap1cena2video3.mp4",
+        caption: "Cena 2 — Vídeo 3."
+    },
+    {
+        id: "cap1-cena2-texto-4",
+        type: "text",
+        paragraphs: [
+            "Ao se aproximar do corpo ao chão, ele viu um rapaz completamente ensanguentado, com as vestes rasgadas e uma katana velha empunhada na mão esquerda. — Só um? — o rapaz disse, tossindo sangue. — Se queriam me matar, deviam ter mandado um esquadrão inteiro. Ele apontou a lâmina trêmula diretamente para o rosto de Caleb. — Te matar? Eu nem sei quem você é. E, nessas condições, você não conseguiria enfrentar ninguém — retrucou Caleb, frio."
+        ]
+    },
+    {
+        id: "cap1-cena2-video-4",
+        type: "video",
+        sceneLabel: "Vídeo 4",
+        title: "O Rapaz da Katana",
+        src: "https://github.com/malveiracaiodev/EryonChronicles/releases/download/Cap1Videos/cap1cena2video4.mp4",
+        caption: "Cena 2 — Vídeo 4."
+    },
+    {
+        id: "cap1-cena2-texto-5",
+        type: "text",
+        paragraphs: [
+            "Você... não é um deles? — o rapaz perguntou, fazendo um esforço colossal. — Não sei de quem você está falando, mas se continuar se mexendo, vai morrer — Caleb disse, receoso. — Fique quieto enquanto eu procuro alguma coisa para te ajudar. Mesmo sem conhecer o estranho, Caleb sentiu uma vontade inexplicável de ajudá-lo. Uma sensação de confiança que ele não sabia explicar."
+        ]
+    },
+    {
+        id: "cap1-cena2-video-5",
+        type: "video",
+        sceneLabel: "Vídeo 5",
+        title: "Uma Confiança Inexplicável",
+        src: "https://github.com/malveiracaiodev/EryonChronicles/releases/download/Cap1Videos/cap1cena2video5.mp4",
+        caption: "Cena 2 — Vídeo 5."
+    },
+    {
+        id: "cap1-cena2-texto-6",
+        type: "text",
+        paragraphs: [
+            "A porta principal cedeu com um rangido baixo. Caleb entrou. O contraste foi imediato. Se do lado de fora o navio parecia abandonado e morto… ali dentro tudo estava em ordem. Limpo. Organizado de forma quase obsessiva. Como se alguém ainda cuidasse daquele lugar. Ou tivesse cuidado… até pouco tempo atrás. Ele avançou devagar, os olhos atentos a cada detalhe. Uma estante ocupava parte da parede, repleta de livros perfeitamente alinhados. Nenhum fora do lugar. Nenhum coberto de poeira. Exceto um. Um único livro destoava de todo o resto. Velho. Surrado. Desgastado pelo tempo. Caleb se aproximou. Hesitou por um segundo… e o pegou. Ao tocá-lo, uma sensação estranha percorreu seu corpo. Não era dor, nem calor. Era… familiaridade. Como se aquilo tivesse alguma ligação com o seu passado. Ele franziu a testa, confuso, mas não tinha tempo a perder. Guardou o livro junto ao corpo e continuou."
+        ]
+    },
+    {
+        id: "cap1-cena2-video-6",
+        type: "video",
+        sceneLabel: "Vídeo 6",
+        title: "O Interior Impecável e o Livro Velho",
+        src: "https://github.com/malveiracaiodev/EryonChronicles/releases/download/Cap1Videos/cap1cena2video6.mp4",
+        caption: "Cena 2 — Vídeo 6."
+    },
+    {
+        id: "cap1-cena2-texto-7",
+        type: "text",
+        paragraphs: [
+            "Ainda nos corredores do navio A primeira porta se abriu com facilidade: um dormitório. Oito camas alinhadas com precisão militar. Lençóis esticados. Nenhuma marca de uso recente, nenhum sinal de pressa. Tudo perfeito demais. Caleb caminhou entre elas, observando. Nada. Nenhum remédio, nenhuma pista. Aquela organização impecável começava a incomodá-lo. Ele saiu e parou diante da segunda porta. Dessa vez, hesitou. Algo ali dentro parecia diferente. Mais pesado. Mesmo sem entender o porquê, seu corpo reagia àquela atmosfera. Ainda assim, ele a abriu. O impacto foi imediato: Armas. De todos os tipos. Espadas, lanças, lâminas curtas… todas polidas, afiadas, prontas para o combate. Dispostas com um cuidado cirúrgico, como se cada uma tivesse seu lugar exato. Ferramentas de manutenção estavam espalhadas ao redor, também organizadas. Aquilo não era um simples navio mercantil. Era um arsenal. O olhar de Caleb percorreu o ambiente até parar em uma mesa central. Sobre ela, repousava uma pequena caixa marcada com um símbolo medicinal conhecido. Ele se aproximou rapidamente e a abriu. Bandagens, frascos e instrumentos básicos. Um kit de primeiros socorros. Sem perder mais tempo, Caleb pegou o kit e saiu. Seus passos agora eram mais rápidos, mais firmes. Mas, ao atravessar o corredor de volta, ele teve a estranha sensação de que não estava sozinho. Como se algo o observasse diretamente das sombras. Ele ignorou. Por enquanto."
+        ]
+    },
+    {
+        id: "cap1-cena2-video-7",
+        type: "video",
+        sceneLabel: "Vídeo 7",
+        title: "Dormitório, Arsenal e as Sombras",
+        src: "https://github.com/malveiracaiodev/EryonChronicles/releases/download/Cap1Videos/cap1cena2video7.mp4",
+        caption: "Cena 2 — Vídeo 7."
+    },
+    {
+        id: "cap1-cena2-texto-8",
+        type: "text",
+        paragraphs: [
+            "Ao retornar ao convés, a tempestade ainda rugia violentamente ao redor do navio. O rapaz continuava caído no chão, imóvel, mas consciente. Esperando. Caleb se aproximou, ajoelhando-se ao lado dele. Sem dizer nada, começou a abrir o kit. Suas mãos se moviam com cuidado, quase que instintivamente, como se já tivesse feito aquilo centenas de vezes, mesmo sem memórias. O rapaz observava em silêncio, com os olhos semicerrados, mas atentos."
+        ]
+    },
+    {
+        id: "cap1-cena2-video-8",
+        type: "video",
+        sceneLabel: "Vídeo 8",
+        title: "Retorno ao Convés e Primeiros Socorros",
+        src: "https://github.com/malveiracaiodev/EryonChronicles/releases/download/Cap1Videos/cap1cena2video8.mp4",
+        caption: "Cena 2 — Vídeo 8."
     }
 ];
 
@@ -132,7 +237,7 @@ export const CAP1_DATA: ChapterData = {
             blocks: cap1Cena1Blocks,
             prevScene: null,
             nextScene: {
-                label: "Cena 2 • A resposta do oceano",
+                label: "Cena 2 • Buscando a resposta no oceano",
                 route: "/capitulos/cap1/cena2"
             }
         },
@@ -140,7 +245,7 @@ export const CAP1_DATA: ChapterData = {
             id: "cena2",
             sceneCode: "cap1_cena2",
             sceneLabel: "Cena 2",
-            sceneTitle: "A resposta do oceano",
+            sceneTitle: "Buscando a resposta no oceano",
             paragraphs: cap1Cena2Blocks
                 .filter((b) => b.type === "text")
                 .flatMap((b) => b.paragraphs),
