@@ -253,6 +253,22 @@ const cap1Cena3Blocks: SceneBlock[] = [
         title: "Rumo ao Norte Sob a Lua",
         src: "https://github.com/malveiracaiodev/EryonChronicles/releases/download/Cap1Videos/cap1cena3video1.mp4",
         caption: "Cena 3 — Vídeo 1."
+    },
+    {
+        id: "cap1-cena3-texto-2",
+        type: "text",
+        paragraphs: [
+            "Em meio a conversa, os dois sentiram no ar uma sensação estranha, um aperto, como uma pressão que os fez ficarem apreensivos.",
+            "De repente, com um rugido ensurdecedor, uma onda colossal se ergueu, revelando um enorme dragão roxo, com as escamas brilhantes refletindo a luz fraca do céu. Seus olhos faiscavam com fúria. Kylo então sacou a sua katana e gritou para Caleb: \"Prepare-se!\". Mas, ao olhar para Caleb, viu algo que o deixou perplexo. As mãos de Caleb estavam em volta das chamas azuis, elas estavam tensas e aumentavam cada vez mais."
+        ]
+    },
+    {
+        id: "cap1-cena3-video-2",
+        type: "video",
+        sceneLabel: "Vídeo 2",
+        title: "O Dragão Roxo e as Chamas Azuis",
+        src: "https://github.com/malveiracaiodev/EryonChronicles/releases/download/Cap1Videos/cap1cena3video2.mp4",
+        caption: "Cena 3 — Vídeo 2."
     }
 ];
 
