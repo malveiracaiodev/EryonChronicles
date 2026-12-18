@@ -299,6 +299,51 @@ const cap1Cena3Blocks: SceneBlock[] = [
         title: "Fragmento Ômega Azul",
         src: "https://github.com/malveiracaiodev/EryonChronicles/releases/download/Cap1Videos/cap1cena3video4.mp4",
         caption: "Cena 3 — Vídeo 4."
+    },
+    {
+        id: "cap1-cena3-texto-5",
+        type: "text",
+        paragraphs: [
+            "— Como...? — murmurou Kylo, atônito. — Fragmento ômega azul? — Eu não sei... foi impulsivo... — respondeu Caleb, confuso. As chamas voltaram a envolver suas mãos, dançando como se tivessem vontade própria. Kylo, empolgado, tirou do bolso um objeto estranho, parecido com uma bússola. — E nem aparece no radar... — disse, animado."
+        ]
+    },
+    {
+        id: "cap1-cena3-video-5",
+        type: "video",
+        sceneLabel: "Vídeo 5",
+        title: "Fora do Radar",
+        src: "https://github.com/malveiracaiodev/EryonChronicles/releases/download/Cap1Videos/cap1cena3video5.mp4",
+        caption: "Cena 3 — Vídeo 5."
+    },
+    {
+        id: "cap1-cena3-texto-6",
+        type: "text",
+        paragraphs: [
+            "— Radar? — Caleb franziu o cenho. — Isso detecta o uso de poder não autorizado. Deveria mostrar sua marca registrada pelo selo e indicar sua localização. Mas você não aparece. — Kylo sorriu, quase incrédulo."
+        ]
+    },
+    {
+        id: "cap1-cena3-video-6",
+        type: "video",
+        sceneLabel: "Vídeo 6",
+        title: "Sem Selo no Radar",
+        src: "https://github.com/malveiracaiodev/EryonChronicles/releases/download/Cap1Videos/cap1cena3video6.mp4",
+        caption: "Cena 3 — Vídeo 6."
+    },
+    {
+        id: "cap1-cena3-texto-7",
+        type: "text",
+        paragraphs: [
+            "— Você pode ser nossa arma secreta! Caleb se afastou, perturbado pelas revelações. Kylo, por outro lado, não conseguia esconder o entusiasmo. O tempo começou a se abrir, revelando o pôr do sol alaranjado atrás das nuvens. Caleb lembrou do livro que havia pego na biblioteca e o abriu. Na capa lia-se: “Contos de uma liberdade perdida”. Logo abaixo, um rabisco dizia: “Não há paz sem liberdade.”"
+        ]
+    },
+    {
+        id: "cap1-cena3-video-7",
+        type: "video",
+        sceneLabel: "Vídeo 7",
+        title: "Contos de uma Liberdade Perdida",
+        src: "https://github.com/malveiracaiodev/EryonChronicles/releases/download/Cap1Videos/cap1cena3video7.mp4",
+        caption: "Cena 3 — Vídeo 7."
     }
 ];
 
