@@ -344,6 +344,21 @@ const cap1Cena3Blocks: SceneBlock[] = [
         title: "Contos de uma Liberdade Perdida",
         src: "https://github.com/malveiracaiodev/EryonChronicles/releases/download/Cap1Videos/cap1cena3video7.mp4",
         caption: "Cena 3 — Vídeo 7."
+    },
+    {
+        id: "cap1-cena3-texto-8",
+        type: "text",
+        paragraphs: [
+            "O livro narrava histórias de um mundo onde cada país tinha suas próprias leis, mas a liberdade era maior e a paz verdadeira. Onde havia luz, surgiam trevas; e onde havia trevas, a luz podia nascer para iluminar o mundo. Caleb fechou o livro, pensativo. — Talvez se eu trilhar esse caminho, possa encontrar alguma resposta... — murmurou."
+        ]
+    },
+    {
+        id: "cap1-cena3-video-8",
+        type: "video",
+        sceneLabel: "Vídeo 8",
+        title: "Luz, Trevas e o Caminho das Respostas",
+        src: "https://github.com/malveiracaiodev/EryonChronicles/releases/download/Cap1Videos/cap1cena3video8.mp4",
+        caption: "Cena 3 — Vídeo 8."
     }
 ];
 
