@@ -11,6 +11,10 @@ const LAST_CHAPTER_STORAGE_KEY = "eryon_last_chapter";
 export function Cap1Cena3(): React.JSX.Element {
     const chapterHeaderLabel = `Capítulo ${CAP1_DATA.number} • ${CAP1_DATA.title}`;
     const blocks: SceneBlock[] = CAP1_CENA3_DATA.blocks ?? [];
+    const nextScene = CAP1_CENA3_DATA.nextScene ?? {
+        label: "Cena 4 • O Peso do Governo Mundial",
+        route: "/capitulos/cap1/cena4"
+    };
 
     useEffect(() => {
         try {
@@ -98,7 +102,7 @@ export function Cap1Cena3(): React.JSX.Element {
 
                 <SceneNav
                     prevScene={CAP1_CENA3_DATA.prevScene}
-                    nextScene={CAP1_CENA3_DATA.nextScene}
+                    nextScene={nextScene}
                 />
             </div>
         </main>
