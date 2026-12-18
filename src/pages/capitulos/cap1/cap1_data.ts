@@ -238,6 +238,24 @@ const cap1Cena2Blocks: SceneBlock[] = [
     }
 ];
 
+const cap1Cena3Blocks: SceneBlock[] = [
+    {
+        id: "cap1-cena3-texto-1",
+        type: "text",
+        paragraphs: [
+            "Algum tempo depois, Kylo reapareceu vindo do interior do navio, puxando uma pequena caixa com rodas cheia de suprimentos. Seu olhar varria o convés constantemente. Atento. Tenso. — Precisamos sair daqui — disse ele, direto. — Vamos para o seu veleiro. É menor… e mais seguro. Caleb franziu levemente a testa. Não questionou, mas percebeu: Kylo não estava com medo do mar. Estava com medo de algo… que podia aparecer a qualquer momento. Minutos depois, os dois já estavam no veleiro. A tempestade havia passado e o céu começava a se abrir. O mar ainda se agitava levemente, mas agora eles tinham uma direção. Kylo ajustava as velas com precisão, mesmo ainda debilitado. — Norte — determinou ele. — Como você sabe? — perguntou Caleb, observando. Kylo ergueu o olhar para a lua, que brilhava entre as nuvens. — Nesse mar… você não confia em mapas. Você aprende a ler o céu… ou morre perdido nele."
+        ]
+    },
+    {
+        id: "cap1-cena3-video-1",
+        type: "video",
+        sceneLabel: "Vídeo 1",
+        title: "Rumo ao Norte Sob a Lua",
+        src: "https://github.com/malveiracaiodev/EryonChronicles/releases/download/Cap1Videos/cap1cena3video1.mp4",
+        caption: "Cena 3 — Vídeo 1."
+    }
+];
+
 export const CAP1_DATA: ChapterData = {
     id: "cap1",
     number: 1,
@@ -277,6 +295,27 @@ export const CAP1_DATA: ChapterData = {
                 label: "Cena 1 • O Despertar nas Ruínas",
                 route: "/capitulos/cap1/cena1"
             },
+            nextScene: {
+                label: "Cena 3 • Rumo ao Norte",
+                route: "/capitulos/cap1/cena3"
+            }
+        },
+        {
+            id: "cena3",
+            sceneCode: "cap1_cena3",
+            sceneLabel: "Cena 3",
+            sceneTitle: "Rumo ao Norte",
+            paragraphs: cap1Cena3Blocks
+                .filter((b) => b.type === "text")
+                .flatMap((b) => b.paragraphs),
+            videoSrc:
+                "https://github.com/malveiracaiodev/EryonChronicles/releases/download/Cap1Videos/cap1cena3video1.mp4",
+            videoCaption: "Cena 3 — Vídeo 1.",
+            blocks: cap1Cena3Blocks,
+            prevScene: {
+                label: "Cena 2 • Buscando a resposta no oceano",
+                route: "/capitulos/cap1/cena2"
+            },
             nextScene: null
         }
     ]
@@ -284,3 +323,4 @@ export const CAP1_DATA: ChapterData = {
 
 export const CAP1_CENA1_DATA: SceneData = CAP1_DATA.scenes[0];
 export const CAP1_CENA2_DATA: SceneData = CAP1_DATA.scenes[1];
+export const CAP1_CENA3_DATA: SceneData = CAP1_DATA.scenes[2];
