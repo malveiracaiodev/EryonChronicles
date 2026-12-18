@@ -269,6 +269,36 @@ const cap1Cena3Blocks: SceneBlock[] = [
         title: "O Dragão Roxo e as Chamas Azuis",
         src: "https://github.com/malveiracaiodev/EryonChronicles/releases/download/Cap1Videos/cap1cena3video2.mp4",
         caption: "Cena 3 — Vídeo 2."
+    },
+    {
+        id: "cap1-cena3-texto-3",
+        type: "text",
+        paragraphs: [
+            "E então o dragão olhou para eles e questionou: \"Estão em busca do meu poder, meros mortais?\". E então os três ficaram em silêncio por um momento, até que Caleb disse: \"Não estou atrás de poder, só quero saber quem eu sou\". Kylo então deixou sua posição de batalha e baixou sua katana. \"Nós não estamos atrás de poder, nós estamos atrás da liberdade, porque um mundo sem liberdade está numa falsa paz. Quero libertar o povo desse governo totalitário\"."
+        ]
+    },
+    {
+        id: "cap1-cena3-video-3",
+        type: "video",
+        sceneLabel: "Vídeo 3",
+        title: "A Resposta Sob o Olhar do Dragão",
+        src: "https://github.com/malveiracaiodev/EryonChronicles/releases/download/Cap1Videos/cap1cena3video3.mp4",
+        caption: "Cena 3 — Vídeo 3."
+    },
+    {
+        id: "cap1-cena3-texto-4",
+        type: "text",
+        paragraphs: [
+            "Então o dragão olhou bem para Caleb e depois olhou para as mãos dele, que estavam em chamas, e disse: \"É incrível como nós tenhamos nos encontrado tão cedo, Fragmento Ômega Azul. Vejo que realmente não estão atrás do meu poder, mas lhe digo que o destino de vocês está em meio a um turbilhão de bagunça\". Riu o dragão. Depois o dragão voltou para o mar, mergulhou e desapareceu."
+        ]
+    },
+    {
+        id: "cap1-cena3-video-4",
+        type: "video",
+        sceneLabel: "Vídeo 4",
+        title: "Fragmento Ômega Azul",
+        src: "https://github.com/malveiracaiodev/EryonChronicles/releases/download/Cap1Videos/cap1cena3video4.mp4",
+        caption: "Cena 3 — Vídeo 4."
     }
 ];
 
