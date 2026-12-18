@@ -362,6 +362,39 @@ const cap1Cena3Blocks: SceneBlock[] = [
     }
 ];
 
+const cap1Cena4Blocks: SceneBlock[] = [
+    {
+        id: "cap1-cena4-texto-1",
+        type: "text",
+        paragraphs: [
+            "Caleb encarou Kylo por um instante, pensativo. O silêncio durou pouco. — Você achou que eu queria te matar — pontuou Caleb. — Estava esperando alguém? Kylo não respondeu de imediato. Seus olhos se perderam no horizonte. — …Eu estava sendo caçado. Eu era um soldado. E traí o governo mundial. Caleb franziu a testa. — Governo… mundial? A confusão em sua voz era genuína. Kylo virou o rosto lentamente, analisando-o com ainda mais atenção. — Quem é você…? De onde você veio? Caleb soltou um leve riso sem graça, levando a mão à nuca com um olhar distante. — Queria saber te responder. Eu acordei… numa cidade em ruínas. Sem memória. Sem passado. Só com um nome: Caleb. O vento soprou mais forte, esticando as velas. Kylo permaneceu em silêncio por alguns segundos antes de voltar a falar. — O mundo… não é como deveria ser. Existe um governo que controla tudo: cidades, pessoas, informação… e poder."
+        ]
+    },
+    {
+        id: "cap1-cena4-video-1",
+        type: "video",
+        sceneLabel: "Vídeo 1",
+        title: "O Ex-Soldado e o Governo Mundial",
+        src: "https://github.com/malveiracaiodev/EryonChronicles/releases/download/Cap1Videos/cap1cena4video1.mp4",
+        caption: "Cena 4 — Vídeo 1."
+    },
+    {
+        id: "cap1-cena4-texto-2",
+        type: "text",
+        paragraphs: [
+            "Qualquer coisa que fuja do normal, qualquer energia ou habilidade… é proibida. Pessoas como você… são caçadas. O clima mudou, tornando-se mais pesado, mais real. — Primeiro, eles tentam recrutar. Dizem que é “para manter a ordem”. Se você aceita, vira uma ferramenta. Se recusa… vira um alvo. Caleb fechou levemente a mão. As chamas azuis surgiram por um único segundo e desapareceram. Kylo respirou fundo. — Eu não concordei com isso. O mundo não precisa de controle absoluto; precisa de escolha. Se alguém nasce com um poder como o seu… então tem o direito de usá-lo."
+        ]
+    },
+    {
+        id: "cap1-cena4-video-2",
+        type: "video",
+        sceneLabel: "Vídeo 2",
+        title: "Ferramenta ou Alvo",
+        src: "https://github.com/malveiracaiodev/EryonChronicles/releases/download/Cap1Videos/cap1cena4video2.mp4",
+        caption: "Cena 4 — Vídeo 2."
+    }
+];
+
 export const CAP1_DATA: ChapterData = {
     id: "cap1",
     number: 1,
@@ -422,6 +455,27 @@ export const CAP1_DATA: ChapterData = {
                 label: "Cena 2 • Buscando a resposta no oceano",
                 route: "/capitulos/cap1/cena2"
             },
+            nextScene: {
+                label: "Cena 4 • O Peso do Governo Mundial",
+                route: "/capitulos/cap1/cena4"
+            }
+        },
+        {
+            id: "cena4",
+            sceneCode: "cap1_cena4",
+            sceneLabel: "Cena 4",
+            sceneTitle: "O Peso do Governo Mundial",
+            paragraphs: cap1Cena4Blocks
+                .filter((b) => b.type === "text")
+                .flatMap((b) => b.paragraphs),
+            videoSrc:
+                "https://github.com/malveiracaiodev/EryonChronicles/releases/download/Cap1Videos/cap1cena4video1.mp4",
+            videoCaption: "Cena 4 — Vídeo 1.",
+            blocks: cap1Cena4Blocks,
+            prevScene: {
+                label: "Cena 3 • Rumo ao Norte",
+                route: "/capitulos/cap1/cena3"
+            },
             nextScene: null
         }
     ]
@@ -430,3 +484,4 @@ export const CAP1_DATA: ChapterData = {
 export const CAP1_CENA1_DATA: SceneData = CAP1_DATA.scenes[0];
 export const CAP1_CENA2_DATA: SceneData = CAP1_DATA.scenes[1];
 export const CAP1_CENA3_DATA: SceneData = CAP1_DATA.scenes[2];
+export const CAP1_CENA4_DATA: SceneData = CAP1_DATA.scenes[3];
