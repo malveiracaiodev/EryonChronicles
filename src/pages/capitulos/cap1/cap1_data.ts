@@ -485,6 +485,163 @@ const cap1Cena4Blocks: SceneBlock[] = [
         title: "Novas Vestes e a Sombra",
         src: "https://github.com/malveiracaiodev/EryonChronicles/releases/download/Cap1Videos/cap1cena4video8.mp4",
         caption: "Cena 4 — Vídeo 8."
+    },
+    {
+        id: "cap1-cena4-texto-9",
+        type: "text",
+        paragraphs: [
+            "Após vestirem roupas novas, despediram-se e seguiram em direção à cidade central.",
+            "— Sigam reto por ali. Em cerca de quarenta minutos chegarão à cidade central — disse o assistente do prefeito, acenando.",
+            "— Até mais, obrigado! — respondeu Kylo.",
+            "Enquanto caminhavam, Caleb avistou uma pequena montanha com uma casa solitária no topo. Na varanda, um velho os observava em silêncio. Caleb sentiu um impulso inexplicável de subir até lá."
+        ]
+    },
+    {
+        id: "cap1-cena4-video-9",
+        type: "video",
+        sceneLabel: "Vídeo 9",
+        title: "A Casa no Topo da Montanha",
+        src: "https://github.com/malveiracaiodev/EryonChronicles/releases/download/Cap1Videos/cap1cena4video9.mp4",
+        caption: "Cena 4 — Vídeo 9."
+    },
+    {
+        id: "cap1-cena4-texto-10",
+        type: "text",
+        paragraphs: [
+            "— Você quer ir ou vai esperar aqui embaixo? — perguntou Caleb.",
+            "— Tá brincando, né? — Kylo riu. — Um velhote assustador numa casinha em cima da montanha? É claro que eu também vou.",
+            "Subiram a escadaria estreita até o topo. O velho os recebeu com voz áspera:",
+            "— O que vocês querem aqui?",
+            "— Fiquei curioso... acredito que algo me trouxe até aqui — disse Caleb, angustiado.",
+            "— Vocês não são daqui, não é? — perguntou o velho, agora mais calmo.",
+            "— Não — responderam os dois juntos."
+        ]
+    },
+    {
+        id: "cap1-cena4-video-10",
+        type: "video",
+        sceneLabel: "Vídeo 10",
+        title: "A Escadaria e o Encontro",
+        src: "https://github.com/malveiracaiodev/EryonChronicles/releases/download/Cap1Videos/cap1cena4video10.mp4",
+        caption: "Cena 4 — Vídeo 10."
+    },
+    {
+        id: "cap1-cena4-texto-11",
+        type: "text",
+        paragraphs: [
+            "O velho sorriu, como quem confirma uma suspeita antiga.",
+            "— Ah, entendi. Venham, vamos conversar lá dentro. Estive esperando por vocês há muitos anos.",
+            "A casa de madeira rangia sob seus pés, cheirava a velhice e poeira. Sentaram-se à mesa, onde o velho lhes serviu uma refeição simples."
+        ]
+    },
+    {
+        id: "cap1-cena4-video-11",
+        type: "video",
+        sceneLabel: "Vídeo 11",
+        title: "À Mesa na Casa de Madeira",
+        src: "https://github.com/malveiracaiodev/EryonChronicles/releases/download/Cap1Videos/cap1cena4video11.mp4",
+        caption: "Cena 4 — Vídeo 11."
+    },
+    {
+        id: "cap1-cena4-texto-12",
+        type: "text",
+        paragraphs: [
+            "Então, com voz grave, apresentou-se:",
+            "— Eu sou Argo Stormhold, o último da minha família. Ninguém nesta época me conhece... e sou muito mais velho do que pareço ser.",
+            "— Quantos anos você tem? — perguntou Kylo.",
+            "— Isso não importa. O que importa agora é o caminho que vocês estão decidindo trilhar e as dúvidas que carregam no coração."
+        ]
+    },
+    {
+        id: "cap1-cena4-video-12",
+        type: "video",
+        sceneLabel: "Vídeo 12",
+        title: "Argo Stormhold",
+        src: "https://github.com/malveiracaiodev/EryonChronicles/releases/download/Cap1Videos/cap1cena4video12.mp4",
+        caption: "Cena 4 — Vídeo 12."
+    },
+    {
+        id: "cap1-cena4-texto-13",
+        type: "text",
+        paragraphs: [
+            "Kylo estreitou os olhos, firme:",
+            "— Eu não tenho dúvidas. Já sei o que tenho que fazer!",
+            "Argo sorriu com sarcasmo.",
+            "— E como pretende, sozinho, derrotar um império que dura séculos?",
+            "Caleb se assustou.",
+            "— Como você sabe disso?",
+            "— Porque essa guerra é muito mais antiga do que vocês imaginam. Vocês não estão prontos para enfrentar um exército inteiro. Precisam ficar mais fortes e encontrar aliados."
+        ]
+    },
+    {
+        id: "cap1-cena4-video-13",
+        type: "video",
+        sceneLabel: "Vídeo 13",
+        title: "Uma Guerra Mais Antiga",
+        src: "https://github.com/malveiracaiodev/EryonChronicles/releases/download/Cap1Videos/cap1cena4video13.mp4",
+        caption: "Cena 4 — Vídeo 13."
+    },
+    {
+        id: "cap1-cena4-texto-14",
+        type: "text",
+        paragraphs: [
+            "Caleb olhou para o livro que carregava. Argo, ao vê-lo, arregalou os olhos.",
+            "— É incrível que esse livro tenha chegado até você. O governo destruiu quase todos para sufocar esperanças. Caleb, você ainda não despertou seu verdadeiro potencial."
+        ]
+    },
+    {
+        id: "cap1-cena4-video-14",
+        type: "video",
+        sceneLabel: "Vídeo 14",
+        title: "O Livro Que Sobreviveu",
+        src: "https://github.com/malveiracaiodev/EryonChronicles/releases/download/Cap1Videos/cap1cena4video14.mp4",
+        caption: "Cena 4 — Vídeo 14."
+    },
+    {
+        id: "cap1-cena4-texto-15",
+        type: "text",
+        paragraphs: [
+            "Argo andou um pouco, abriu um baú antigo. De dentro, retirou um pergaminho e o entregou a Caleb. Depois, ergueu uma katana reluzente e olhou nos olhos de Kylo.",
+            "— Esta é a Dark Tsurugi IV. Forjada por mãos que conheciam a essência da guerra e da liberdade. Não é apenas uma arma... é um legado."
+        ]
+    },
+    {
+        id: "cap1-cena4-video-15",
+        type: "video",
+        sceneLabel: "Vídeo 15",
+        title: "Dark Tsurugi IV",
+        src: "https://github.com/malveiracaiodev/EryonChronicles/releases/download/Cap1Videos/cap1cena4video15.mp4",
+        caption: "Cena 4 — Vídeo 15."
+    },
+    {
+        id: "cap1-cena4-texto-16",
+        type: "text",
+        paragraphs: [
+            "Caleb abriu o pergaminho. Nele havia três símbolos: um nome — Raitory, um emblema desconhecido e o desenho de um machado. Ao focar no emblema, Caleb entrou em transe. Viu um cristal flutuando dentro de uma fortaleza cercada pelo exército do governo mundial. Era o lácrima, que carregava o poder do selo e o transportava para um portal mágico com runas antigas."
+        ]
+    },
+    {
+        id: "cap1-cena4-video-16",
+        type: "video",
+        sceneLabel: "Vídeo 16",
+        title: "Raitory e o Lácrima",
+        src: "https://github.com/malveiracaiodev/EryonChronicles/releases/download/Cap1Videos/cap1cena4video16.mp4",
+        caption: "Cena 4 — Vídeo 16."
+    },
+    {
+        id: "cap1-cena4-texto-17",
+        type: "text",
+        paragraphs: [
+            "Caleb acordou em segundos, mas ninguém percebeu o que acontecera. Argo suspirou, deitou-se e silenciou. Kylo percebeu que ele não estava mais vivo. Em silêncio, prendeu a katana nas costas. Caleb guardou o pergaminho dentro do livro. Juntos, desceram rumo a Bohemian."
+        ]
+    },
+    {
+        id: "cap1-cena4-video-17",
+        type: "video",
+        sceneLabel: "Vídeo 17",
+        title: "O Último Suspiro e o Rumo a Bohemian",
+        src: "https://github.com/malveiracaiodev/EryonChronicles/releases/download/Cap1Videos/cap1cena4video17.mp4",
+        caption: "Cena 4 — Vídeo 17."
     }
 ];
 
