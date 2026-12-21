@@ -645,6 +645,27 @@ const cap1Cena4Blocks: SceneBlock[] = [
     }
 ];
 
+const cap1Cena5Blocks: SceneBlock[] = [
+    {
+        id: "cap1-cena5-texto-1",
+        type: "text",
+        paragraphs: [
+            "Após alguns minutos andando pelas proximidades do cais de Captur, Kylo e Caleb avistaram a entrada da cidade de Bohemian.",
+            "— Ali está a cidade, e mais alguns minutos ao leste tem uma pequena base do exército do governo mundial. — Disse Kylo.",
+            "— Vamos pela cidade ver se descobrimos algo. — Respondeu Caleb.",
+            "E continuaram em direção à cidade."
+        ]
+    },
+    {
+        id: "cap1-cena5-video-1",
+        type: "video",
+        sceneLabel: "Vídeo 1",
+        title: "Os Portões de Bohemian",
+        src: "https://github.com/malveiracaiodev/EryonChronicles/releases/download/Cap1Videos/cap1cena5video1.mp4",
+        caption: "Cena 5 — Vídeo 1."
+    }
+];
+
 export const CAP1_DATA: ChapterData = {
     id: "cap1",
     number: 1,
@@ -726,6 +747,27 @@ export const CAP1_DATA: ChapterData = {
                 label: "Cena 3 • Rumo ao Norte",
                 route: "/capitulos/cap1/cena3"
             },
+            nextScene: {
+                label: "Cena 5 • Os Portões de Bohemian",
+                route: "/capitulos/cap1/cena5"
+            }
+        },
+        {
+            id: "cena5",
+            sceneCode: "cap1_cena5",
+            sceneLabel: "Cena 5",
+            sceneTitle: "Os Portões de Bohemian",
+            paragraphs: cap1Cena5Blocks
+                .filter((b) => b.type === "text")
+                .flatMap((b) => b.paragraphs),
+            videoSrc:
+                "https://github.com/malveiracaiodev/EryonChronicles/releases/download/Cap1Videos/cap1cena5video1.mp4",
+            videoCaption: "Cena 5 — Vídeo 1.",
+            blocks: cap1Cena5Blocks,
+            prevScene: {
+                label: "Cena 4 • O Peso do Governo Mundial",
+                route: "/capitulos/cap1/cena4"
+            },
             nextScene: null
         }
     ]
@@ -735,3 +777,4 @@ export const CAP1_CENA1_DATA: SceneData = CAP1_DATA.scenes[0];
 export const CAP1_CENA2_DATA: SceneData = CAP1_DATA.scenes[1];
 export const CAP1_CENA3_DATA: SceneData = CAP1_DATA.scenes[2];
 export const CAP1_CENA4_DATA: SceneData = CAP1_DATA.scenes[3];
+export const CAP1_CENA5_DATA: SceneData = CAP1_DATA.scenes[4];
