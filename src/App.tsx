@@ -1,7 +1,7 @@
 import React from "react";
 import { HashRouter, Navigate, Route, Routes } from "react-router-dom";
 import Home from "./pages/home";
-import Capitulos from "./pages/capitulos";
+import Capitulos from "./pages/Capitulos";
 import Cap1Cena1 from "./pages/capitulos/cap1/cap1_cena1";
 import Cap1Cena2 from "./pages/capitulos/cap1/cap1_cena2";
 import Cap1Cena3 from "./pages/capitulos/cap1/cap1_cena3";
