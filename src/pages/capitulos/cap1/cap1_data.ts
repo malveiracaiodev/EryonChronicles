@@ -701,6 +701,23 @@ const cap1Cena5Blocks: SceneBlock[] = [
         title: "O Radar Dispara em Saquêjáh",
         src: `${BASE_RELEASE_URL}/cap1cena5video3.mp4`,
         caption: "Cena 5 — Vídeo 3."
+    },
+    {
+        id: "cap1-cena5-texto-4",
+        type: "text",
+        paragraphs: [
+            "Então, eles saíram do bar e viram uma garota jogada no chão cercada por quatro soldados do governo mundial e um tenente. A garota jogada ao chão gritava pedindo que eles se afastassem, e Kylo e Caleb foram para perto da situação.",
+            "— Não use seu poder! — disse Kylo para Caleb.",
+            "— SAIAM DE PERTO DE MIM! — gritou a garota."
+        ]
+    },
+    {
+        id: "cap1-cena5-video-4",
+        type: "video",
+        sceneLabel: "Vídeo 4",
+        title: "Cerco na Rua de Bohemian",
+        src: `${BASE_RELEASE_URL}/cap1cena5video4.mp4`,
+        caption: "Cena 5 — Vídeo 4."
     }
 ];
 
