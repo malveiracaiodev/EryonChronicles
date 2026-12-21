@@ -15,6 +15,10 @@ export function Cap1Cena4(): React.JSX.Element {
         label: "Cena 3 • Rumo ao Norte",
         route: "/capitulos/cap1/cena3"
     };
+    const nextScene = CAP1_CENA4_DATA.nextScene ?? {
+        label: "Cena 5 • Os Portões de Bohemian",
+        route: "/capitulos/cap1/cena5"
+    };
 
     useEffect(() => {
         try {
@@ -102,7 +106,7 @@ export function Cap1Cena4(): React.JSX.Element {
 
                 <SceneNav
                     prevScene={prevScene}
-                    nextScene={CAP1_CENA4_DATA.nextScene}
+                    nextScene={nextScene}
                 />
             </div>
         </main>
@@ -110,4 +114,3 @@ export function Cap1Cena4(): React.JSX.Element {
 }
 
 export default Cap1Cena4;
-
