@@ -1,5 +1,8 @@
 import type { ChapterData, SceneBlock, SceneData } from "../../../data/scene_types";
 
+const BASE_RELEASE_URL =
+    "https://github.com/malveiracaiodev/EryonChronicles/releases/download/Cap1Videos";
+
 const cap1Cena1Blocks: SceneBlock[] = [
     {
         id: "cap1-cena1-texto-1",
@@ -14,7 +17,7 @@ const cap1Cena1Blocks: SceneBlock[] = [
         type: "video",
         sceneLabel: "Vídeo 1",
         title: "O Despertar nas Ruínas",
-        src: "https://github.com/malveiracaiodev/EryonChronicles/releases/download/Cap1Videos/cap1cena1video1.mp4",
+        src: `${BASE_RELEASE_URL}/cap1cena1video1.mp4`,
         caption: "Cena 1 — Vídeo 1."
     },
     {
@@ -29,7 +32,7 @@ const cap1Cena1Blocks: SceneBlock[] = [
         type: "video",
         sceneLabel: "Vídeo 2",
         title: "A Cratera e a Solidão",
-        src: "https://github.com/malveiracaiodev/EryonChronicles/releases/download/Cap1Videos/cap1cena1video2.mp4",
+        src: `${BASE_RELEASE_URL}/cap1cena1video2.mp4`,
         caption: "Cena 1 — Vídeo 2."
     },
     {
@@ -44,7 +47,7 @@ const cap1Cena1Blocks: SceneBlock[] = [
         type: "video",
         sceneLabel: "Vídeo 3",
         title: "As Chamas Azuis",
-        src: "https://github.com/malveiracaiodev/EryonChronicles/releases/download/Cap1Videos/cap1cena1video3.mp4",
+        src: `${BASE_RELEASE_URL}/cap1cena1video3.mp4`,
         caption: "Cena 1 — Vídeo 3."
     },
     {
@@ -59,7 +62,7 @@ const cap1Cena1Blocks: SceneBlock[] = [
         type: "video",
         sceneLabel: "Vídeo 4",
         title: "Escalando a Muralha da Cratera",
-        src: "https://github.com/malveiracaiodev/EryonChronicles/releases/download/Cap1Videos/cap1cena1video4.mp4",
+        src: `${BASE_RELEASE_URL}/cap1cena1video4.mp4`,
         caption: "Cena 1 — Vídeo 4."
     },
     {
@@ -75,7 +78,7 @@ const cap1Cena1Blocks: SceneBlock[] = [
         type: "video",
         sceneLabel: "Vídeo 5",
         title: "O Oceano e o Símbolo na Costa",
-        src: "https://github.com/malveiracaiodev/EryonChronicles/releases/download/Cap1Videos/cap1cena1video5.mp4",
+        src: `${BASE_RELEASE_URL}/cap1cena1video5.mp4`,
         caption: "Cena 1 — Vídeo 5."
     },
     {
@@ -90,7 +93,7 @@ const cap1Cena1Blocks: SceneBlock[] = [
         type: "video",
         sceneLabel: "Vídeo 6",
         title: "A Tempestade no Oceano Profundo",
-        src: "https://github.com/malveiracaiodev/EryonChronicles/releases/download/Cap1Videos/cap1cena1video6.mp4",
+        src: `${BASE_RELEASE_URL}/cap1cena1video6.mp4`,
         caption: "Cena 1 — Vídeo 6."
     }
 ];
@@ -108,7 +111,7 @@ const cap1Cena2Blocks: SceneBlock[] = [
         type: "video",
         sceneLabel: "Vídeo 1",
         title: "A Sombra no Horizonte",
-        src: "https://github.com/malveiracaiodev/EryonChronicles/releases/download/Cap1Videos/cap1cena2video1.mp4",
+        src: `${BASE_RELEASE_URL}/cap1cena2video1.mp4`,
         caption: "Cena 2 — Vídeo 1."
     },
     {
@@ -123,7 +126,7 @@ const cap1Cena2Blocks: SceneBlock[] = [
         type: "video",
         sceneLabel: "Vídeo 2",
         title: "Subindo a Bordo",
-        src: "https://github.com/malveiracaiodev/EryonChronicles/releases/download/Cap1Videos/cap1cena2video2.mp4",
+        src: `${BASE_RELEASE_URL}/cap1cena2video2.mp4`,
         caption: "Cena 2 — Vídeo 2."
     },
     {
@@ -138,7 +141,7 @@ const cap1Cena2Blocks: SceneBlock[] = [
         type: "video",
         sceneLabel: "Vídeo 3",
         title: "O Símbolo no Mastro",
-        src: "https://github.com/malveiracaiodev/EryonChronicles/releases/download/Cap1Videos/cap1cena2video3.mp4",
+        src: `${BASE_RELEASE_URL}/cap1cena2video3.mp4`,
         caption: "Cena 2 — Vídeo 3."
     },
     {
@@ -153,7 +156,7 @@ const cap1Cena2Blocks: SceneBlock[] = [
         type: "video",
         sceneLabel: "Vídeo 4",
         title: "O Rapaz da Katana",
-        src: "https://github.com/malveiracaiodev/EryonChronicles/releases/download/Cap1Videos/cap1cena2video4.mp4",
+        src: `${BASE_RELEASE_URL}/cap1cena2video4.mp4`,
         caption: "Cena 2 — Vídeo 4."
     },
     {
@@ -168,7 +171,7 @@ const cap1Cena2Blocks: SceneBlock[] = [
         type: "video",
         sceneLabel: "Vídeo 5",
         title: "Uma Confiança Inexplicável",
-        src: "https://github.com/malveiracaiodev/EryonChronicles/releases/download/Cap1Videos/cap1cena2video5.mp4",
+        src: `${BASE_RELEASE_URL}/cap1cena2video5.mp4`,
         caption: "Cena 2 — Vídeo 5."
     },
     {
@@ -183,14 +186,14 @@ const cap1Cena2Blocks: SceneBlock[] = [
         type: "video",
         sceneLabel: "Vídeo 6",
         title: "O Interior Impecável e o Livro Velho",
-        src: "https://github.com/malveiracaiodev/EryonChronicles/releases/download/Cap1Videos/cap1cena2video6.mp4",
+        src: `${BASE_RELEASE_URL}/cap1cena2video6.mp4`,
         caption: "Cena 2 — Vídeo 6."
     },
     {
         id: "cap1-cena2-texto-7",
         type: "text",
         paragraphs: [
-            "Ainda nos corredores do navio A primeira porta se abriu com facilidade: um dormitório. Oito camas alinhadas com precisão militar. Lençóis esticados. Nenhuma marca de uso recente, nenhum sinal de pressa. Tudo perfeito demais. Caleb caminhou entre elas, observando. Nada. Nenhum remédio, nenhuma pista. Aquela organização impecável começava a incomodá-lo. Ele saiu e parou diante da segunda porta. Dessa vez, hesitou. Algo ali dentro parecia diferente. Mais pesado. Mesmo sem entender o porquê, seu corpo reagia àquela atmosfera. Ainda assim, ele a abriu. O impacto foi imediato: Armas. De todos os tipos. Espadas, lanças, lâminas curtas… todas polidas, afiadas, prontas para o combate. Dispostas com um cuidado cirúrgico, como se cada uma tivesse seu lugar exato. Ferramentas de manutenção estavam espalhadas ao redor, também organizadas. Aquilo não era um simples navio mercantil. Era um arsenal. O olhar de Caleb percorreu o ambiente até parar em uma mesa central. Sobre ela, repousava uma pequena caixa marcada com um símbolo medicinal conhecido. Ele se aproximou rapidamente e a abriu. Bandagens, frascos e instrumentos básicos. Um kit de primeiros socorros. Sem perder mais tempo, Caleb pegou o kit e saiu. Seus passos agora eram mais rápidos, mais firmes. Mas, ao atravessar o corredor de volta, ele teve a estranha sensação de que não estava sozinho. Como se algo o observasse diretamente das sombras. Ele ignorou. Por enquanto."
+            "Ainda nos corredores do navio, a primeira porta se abriu com facilidade: um dormitório. Oito camas alinhadas com precisão militar. Lençóis esticados. Nenhuma marca de uso recente, nenhum sinal de pressa. Tudo perfeito demais. Caleb caminhou entre elas, observando. Nada. Nenhum remédio, nenhuma pista. Aquela organização impecável começava a incomodá-lo. Ele saiu e parou diante da segunda porta. Dessa vez, hesitou. Algo ali dentro parecia diferente. Mais pesado. Mesmo sem entender o porquê, seu corpo reagia àquela atmosfera. Ainda assim, ele a abriu. O impacto foi imediato: Armas. De todos os tipos. Espadas, lanças, lâminas curtas… todas polidas, afiadas, prontas para o combate. Dispostas com um cuidado cirúrgico, como se cada uma tivesse seu lugar exato. Ferramentas de manutenção estavam espalhadas ao redor, também organizadas. Aquilo não era um simples navio mercantil. Era um arsenal. O olhar de Caleb percorreu o ambiente até parar em uma mesa central. Sobre ela, repousava uma pequena caixa marcada com um símbolo medicinal conhecido. Ele se aproximou rapidamente e a abriu. Bandagens, frascos e instrumentos básicos. Um kit de primeiros socorros. Sem perder mais tempo, Caleb pegou o kit e saiu. Seus passos agora eram mais rápidos, mais firmes. Mas, ao atravessar o corredor de volta, ele teve a estranha sensação de que não estava sozinho. Como se algo o observasse diretamente das sombras. Ele ignorou. Por enquanto."
         ]
     },
     {
@@ -198,7 +201,7 @@ const cap1Cena2Blocks: SceneBlock[] = [
         type: "video",
         sceneLabel: "Vídeo 7",
         title: "Dormitório, Arsenal e as Sombras",
-        src: "https://github.com/malveiracaiodev/EryonChronicles/releases/download/Cap1Videos/cap1cena2video7.mp4",
+        src: `${BASE_RELEASE_URL}/cap1cena2video7.mp4`,
         caption: "Cena 2 — Vídeo 7."
     },
     {
@@ -213,7 +216,7 @@ const cap1Cena2Blocks: SceneBlock[] = [
         type: "video",
         sceneLabel: "Vídeo 8",
         title: "Retorno ao Convés e Primeiros Socorros",
-        src: "https://github.com/malveiracaiodev/EryonChronicles/releases/download/Cap1Videos/cap1cena2video8.mp4",
+        src: `${BASE_RELEASE_URL}/cap1cena2video8.mp4`,
         caption: "Cena 2 — Vídeo 8."
     },
     {
@@ -233,7 +236,7 @@ const cap1Cena2Blocks: SceneBlock[] = [
         type: "video",
         sceneLabel: "Vídeo 9",
         title: "Kylo Tsurugi e o Mar de Monstros",
-        src: "https://github.com/malveiracaiodev/EryonChronicles/releases/download/Cap1Videos/cap1cena2video9.mp4",
+        src: `${BASE_RELEASE_URL}/cap1cena2video9.mp4`,
         caption: "Cena 2 — Vídeo 9."
     }
 ];
@@ -251,7 +254,7 @@ const cap1Cena3Blocks: SceneBlock[] = [
         type: "video",
         sceneLabel: "Vídeo 1",
         title: "Rumo ao Norte Sob a Lua",
-        src: "https://github.com/malveiracaiodev/EryonChronicles/releases/download/Cap1Videos/cap1cena3video1.mp4",
+        src: `${BASE_RELEASE_URL}/cap1cena3video1.mp4`,
         caption: "Cena 3 — Vídeo 1."
     },
     {
@@ -267,7 +270,7 @@ const cap1Cena3Blocks: SceneBlock[] = [
         type: "video",
         sceneLabel: "Vídeo 2",
         title: "O Dragão Roxo e as Chamas Azuis",
-        src: "https://github.com/malveiracaiodev/EryonChronicles/releases/download/Cap1Videos/cap1cena3video2.mp4",
+        src: `${BASE_RELEASE_URL}/cap1cena3video2.mp4`,
         caption: "Cena 3 — Vídeo 2."
     },
     {
@@ -282,7 +285,7 @@ const cap1Cena3Blocks: SceneBlock[] = [
         type: "video",
         sceneLabel: "Vídeo 3",
         title: "A Resposta Sob o Olhar do Dragão",
-        src: "https://github.com/malveiracaiodev/EryonChronicles/releases/download/Cap1Videos/cap1cena3video3.mp4",
+        src: `${BASE_RELEASE_URL}/cap1cena3video3.mp4`,
         caption: "Cena 3 — Vídeo 3."
     },
     {
@@ -297,7 +300,7 @@ const cap1Cena3Blocks: SceneBlock[] = [
         type: "video",
         sceneLabel: "Vídeo 4",
         title: "Fragmento Ômega Azul",
-        src: "https://github.com/malveiracaiodev/EryonChronicles/releases/download/Cap1Videos/cap1cena3video4.mp4",
+        src: `${BASE_RELEASE_URL}/cap1cena3video4.mp4`,
         caption: "Cena 3 — Vídeo 4."
     },
     {
@@ -312,7 +315,7 @@ const cap1Cena3Blocks: SceneBlock[] = [
         type: "video",
         sceneLabel: "Vídeo 5",
         title: "Fora do Radar",
-        src: "https://github.com/malveiracaiodev/EryonChronicles/releases/download/Cap1Videos/cap1cena3video5.mp4",
+        src: `${BASE_RELEASE_URL}/cap1cena3video5.mp4`,
         caption: "Cena 3 — Vídeo 5."
     },
     {
@@ -327,7 +330,7 @@ const cap1Cena3Blocks: SceneBlock[] = [
         type: "video",
         sceneLabel: "Vídeo 6",
         title: "Sem Selo no Radar",
-        src: "https://github.com/malveiracaiodev/EryonChronicles/releases/download/Cap1Videos/cap1cena3video6.mp4",
+        src: `${BASE_RELEASE_URL}/cap1cena3video6.mp4`,
         caption: "Cena 3 — Vídeo 6."
     },
     {
@@ -342,7 +345,7 @@ const cap1Cena3Blocks: SceneBlock[] = [
         type: "video",
         sceneLabel: "Vídeo 7",
         title: "Contos de uma Liberdade Perdida",
-        src: "https://github.com/malveiracaiodev/EryonChronicles/releases/download/Cap1Videos/cap1cena3video7.mp4",
+        src: `${BASE_RELEASE_URL}/cap1cena3video7.mp4`,
         caption: "Cena 3 — Vídeo 7."
     },
     {
@@ -357,7 +360,7 @@ const cap1Cena3Blocks: SceneBlock[] = [
         type: "video",
         sceneLabel: "Vídeo 8",
         title: "Luz, Trevas e o Caminho das Respostas",
-        src: "https://github.com/malveiracaiodev/EryonChronicles/releases/download/Cap1Videos/cap1cena3video8.mp4",
+        src: `${BASE_RELEASE_URL}/cap1cena3video8.mp4`,
         caption: "Cena 3 — Vídeo 8."
     }
 ];
@@ -375,7 +378,7 @@ const cap1Cena4Blocks: SceneBlock[] = [
         type: "video",
         sceneLabel: "Vídeo 1",
         title: "O Ex-Soldado e o Governo Mundial",
-        src: "https://github.com/malveiracaiodev/EryonChronicles/releases/download/Cap1Videos/cap1cena4video1.mp4",
+        src: `${BASE_RELEASE_URL}/cap1cena4video1.mp4`,
         caption: "Cena 4 — Vídeo 1."
     },
     {
@@ -390,7 +393,7 @@ const cap1Cena4Blocks: SceneBlock[] = [
         type: "video",
         sceneLabel: "Vídeo 2",
         title: "Ferramenta ou Alvo",
-        src: "https://github.com/malveiracaiodev/EryonChronicles/releases/download/Cap1Videos/cap1cena4video2.mp4",
+        src: `${BASE_RELEASE_URL}/cap1cena4video2.mp4`,
         caption: "Cena 4 — Vídeo 2."
     },
     {
@@ -407,7 +410,7 @@ const cap1Cena4Blocks: SceneBlock[] = [
         type: "video",
         sceneLabel: "Vídeo 3",
         title: "O Porto de Captur",
-        src: "https://github.com/malveiracaiodev/EryonChronicles/releases/download/Cap1Videos/cap1cena4video3.mp4",
+        src: `${BASE_RELEASE_URL}/cap1cena4video3.mp4`,
         caption: "Cena 4 — Vídeo 3."
     },
     {
@@ -422,7 +425,7 @@ const cap1Cena4Blocks: SceneBlock[] = [
         type: "video",
         sceneLabel: "Vídeo 4",
         title: "Lanças no Cais",
-        src: "https://github.com/malveiracaiodev/EryonChronicles/releases/download/Cap1Videos/cap1cena4video4.mp4",
+        src: `${BASE_RELEASE_URL}/cap1cena4video4.mp4`,
         caption: "Cena 4 — Vídeo 4."
     },
     {
@@ -438,7 +441,7 @@ const cap1Cena4Blocks: SceneBlock[] = [
         type: "video",
         sceneLabel: "Vídeo 5",
         title: "A Deserção de Kylo",
-        src: "https://github.com/malveiracaiodev/EryonChronicles/releases/download/Cap1Videos/cap1cena4video5.mp4",
+        src: `${BASE_RELEASE_URL}/cap1cena4video5.mp4`,
         caption: "Cena 4 — Vídeo 5."
     },
     {
@@ -453,7 +456,7 @@ const cap1Cena4Blocks: SceneBlock[] = [
         type: "video",
         sceneLabel: "Vídeo 6",
         title: "Abrigo em Captur",
-        src: "https://github.com/malveiracaiodev/EryonChronicles/releases/download/Cap1Videos/cap1cena4video6.mp4",
+        src: `${BASE_RELEASE_URL}/cap1cena4video6.mp4`,
         caption: "Cena 4 — Vídeo 6."
     },
     {
@@ -468,7 +471,7 @@ const cap1Cena4Blocks: SceneBlock[] = [
         type: "video",
         sceneLabel: "Vídeo 7",
         title: "Crime e Punição",
-        src: "https://github.com/malveiracaiodev/EryonChronicles/releases/download/Cap1Videos/cap1cena4video7.mp4",
+        src: `${BASE_RELEASE_URL}/cap1cena4video7.mp4`,
         caption: "Cena 4 — Vídeo 7."
     },
     {
@@ -483,7 +486,7 @@ const cap1Cena4Blocks: SceneBlock[] = [
         type: "video",
         sceneLabel: "Vídeo 8",
         title: "Novas Vestes e a Sombra",
-        src: "https://github.com/malveiracaiodev/EryonChronicles/releases/download/Cap1Videos/cap1cena4video8.mp4",
+        src: `${BASE_RELEASE_URL}/cap1cena4video8.mp4`,
         caption: "Cena 4 — Vídeo 8."
     },
     {
@@ -501,7 +504,7 @@ const cap1Cena4Blocks: SceneBlock[] = [
         type: "video",
         sceneLabel: "Vídeo 9",
         title: "A Casa no Topo da Montanha",
-        src: "https://github.com/malveiracaiodev/EryonChronicles/releases/download/Cap1Videos/cap1cena4video9.mp4",
+        src: `${BASE_RELEASE_URL}/cap1cena4video9.mp4`,
         caption: "Cena 4 — Vídeo 9."
     },
     {
@@ -522,7 +525,7 @@ const cap1Cena4Blocks: SceneBlock[] = [
         type: "video",
         sceneLabel: "Vídeo 10",
         title: "A Escadaria e o Encontro",
-        src: "https://github.com/malveiracaiodev/EryonChronicles/releases/download/Cap1Videos/cap1cena4video10.mp4",
+        src: `${BASE_RELEASE_URL}/cap1cena4video10.mp4`,
         caption: "Cena 4 — Vídeo 10."
     },
     {
@@ -539,7 +542,7 @@ const cap1Cena4Blocks: SceneBlock[] = [
         type: "video",
         sceneLabel: "Vídeo 11",
         title: "À Mesa na Casa de Madeira",
-        src: "https://github.com/malveiracaiodev/EryonChronicles/releases/download/Cap1Videos/cap1cena4video11.mp4",
+        src: `${BASE_RELEASE_URL}/cap1cena4video11.mp4`,
         caption: "Cena 4 — Vídeo 11."
     },
     {
@@ -557,7 +560,7 @@ const cap1Cena4Blocks: SceneBlock[] = [
         type: "video",
         sceneLabel: "Vídeo 12",
         title: "Argo Stormhold",
-        src: "https://github.com/malveiracaiodev/EryonChronicles/releases/download/Cap1Videos/cap1cena4video12.mp4",
+        src: `${BASE_RELEASE_URL}/cap1cena4video12.mp4`,
         caption: "Cena 4 — Vídeo 12."
     },
     {
@@ -578,7 +581,7 @@ const cap1Cena4Blocks: SceneBlock[] = [
         type: "video",
         sceneLabel: "Vídeo 13",
         title: "Uma Guerra Mais Antiga",
-        src: "https://github.com/malveiracaiodev/EryonChronicles/releases/download/Cap1Videos/cap1cena4video13.mp4",
+        src: `${BASE_RELEASE_URL}/cap1cena4video13.mp4`,
         caption: "Cena 4 — Vídeo 13."
     },
     {
@@ -594,7 +597,7 @@ const cap1Cena4Blocks: SceneBlock[] = [
         type: "video",
         sceneLabel: "Vídeo 14",
         title: "O Livro Que Sobreviveu",
-        src: "https://github.com/malveiracaiodev/EryonChronicles/releases/download/Cap1Videos/cap1cena4video14.mp4",
+        src: `${BASE_RELEASE_URL}/cap1cena4video14.mp4`,
         caption: "Cena 4 — Vídeo 14."
     },
     {
@@ -610,7 +613,7 @@ const cap1Cena4Blocks: SceneBlock[] = [
         type: "video",
         sceneLabel: "Vídeo 15",
         title: "Dark Tsurugi IV",
-        src: "https://github.com/malveiracaiodev/EryonChronicles/releases/download/Cap1Videos/cap1cena4video15.mp4",
+        src: `${BASE_RELEASE_URL}/cap1cena4video15.mp4`,
         caption: "Cena 4 — Vídeo 15."
     },
     {
@@ -625,7 +628,7 @@ const cap1Cena4Blocks: SceneBlock[] = [
         type: "video",
         sceneLabel: "Vídeo 16",
         title: "Raitory e o Lácrima",
-        src: "https://github.com/malveiracaiodev/EryonChronicles/releases/download/Cap1Videos/cap1cena4video16.mp4",
+        src: `${BASE_RELEASE_URL}/cap1cena4video16.mp4`,
         caption: "Cena 4 — Vídeo 16."
     },
     {
@@ -640,7 +643,7 @@ const cap1Cena4Blocks: SceneBlock[] = [
         type: "video",
         sceneLabel: "Vídeo 17",
         title: "O Último Suspiro e o Rumo a Bohemian",
-        src: "https://github.com/malveiracaiodev/EryonChronicles/releases/download/Cap1Videos/cap1cena4video17.mp4",
+        src: `${BASE_RELEASE_URL}/cap1cena4video17.mp4`,
         caption: "Cena 4 — Vídeo 17."
     }
 ];
@@ -661,8 +664,25 @@ const cap1Cena5Blocks: SceneBlock[] = [
         type: "video",
         sceneLabel: "Vídeo 1",
         title: "Os Portões de Bohemian",
-        src: "https://github.com/malveiracaiodev/EryonChronicles/releases/download/Cap1Videos/cap1cena5video1.mp4",
+        src: `${BASE_RELEASE_URL}/cap1cena5video1.mp4`,
         caption: "Cena 5 — Vídeo 1."
+    },
+    {
+        id: "cap1-cena5-texto-2",
+        type: "text",
+        paragraphs: [
+            "Entraram então na cidade de Bohemian, que não era muito grande, mas era realmente bem movimentada. Mas o clima mudou rapidamente: os aldeões começaram a se entreolhar, saíram do meio das ruas para as calçadas e ficaram temerosos, encarando Caleb e Kylo como se estivessem com medo.",
+            "Os aldeões começaram a cochichar entre si até que uma jovem mulher apareceu para lhes dar as boas-vindas.",
+            "— Sejam bem-vindos à cidade de Bohemian! — disse a jovem. — Nosso prefeito não está na cidade no momento, deve ter ido a uma viagem de negócios, mas venham comigo! — E andaram em direção a um bar com a placa \"Saquêjáh\"."
+        ]
+    },
+    {
+        id: "cap1-cena5-video-2",
+        type: "video",
+        sceneLabel: "Vídeo 2",
+        title: "Chegada a Bohemian e o bar Saquêjáh",
+        src: `${BASE_RELEASE_URL}/cap1cena5video2.mp4`,
+        caption: "Cena 5 — Vídeo 2."
     }
 ];
 
@@ -679,8 +699,7 @@ export const CAP1_DATA: ChapterData = {
             paragraphs: cap1Cena1Blocks
                 .filter((b) => b.type === "text")
                 .flatMap((b) => b.paragraphs),
-            videoSrc:
-                "https://github.com/malveiracaiodev/EryonChronicles/releases/download/Cap1Videos/cap1cena1video1.mp4",
+            videoSrc: `${BASE_RELEASE_URL}/cap1cena1video1.mp4`,
             videoCaption: "Cena 1 — Animação inicial do Capítulo 1.",
             blocks: cap1Cena1Blocks,
             prevScene: null,
@@ -697,8 +716,7 @@ export const CAP1_DATA: ChapterData = {
             paragraphs: cap1Cena2Blocks
                 .filter((b) => b.type === "text")
                 .flatMap((b) => b.paragraphs),
-            videoSrc:
-                "https://github.com/malveiracaiodev/EryonChronicles/releases/download/Cap1Videos/cap1cena2video1.mp4",
+            videoSrc: `${BASE_RELEASE_URL}/cap1cena2video1.mp4`,
             videoCaption: "Cena 2 — Vídeo 1.",
             blocks: cap1Cena2Blocks,
             prevScene: {
@@ -718,8 +736,7 @@ export const CAP1_DATA: ChapterData = {
             paragraphs: cap1Cena3Blocks
                 .filter((b) => b.type === "text")
                 .flatMap((b) => b.paragraphs),
-            videoSrc:
-                "https://github.com/malveiracaiodev/EryonChronicles/releases/download/Cap1Videos/cap1cena3video1.mp4",
+            videoSrc: `${BASE_RELEASE_URL}/cap1cena3video1.mp4`,
             videoCaption: "Cena 3 — Vídeo 1.",
             blocks: cap1Cena3Blocks,
             prevScene: {
@@ -739,8 +756,7 @@ export const CAP1_DATA: ChapterData = {
             paragraphs: cap1Cena4Blocks
                 .filter((b) => b.type === "text")
                 .flatMap((b) => b.paragraphs),
-            videoSrc:
-                "https://github.com/malveiracaiodev/EryonChronicles/releases/download/Cap1Videos/cap1cena4video1.mp4",
+            videoSrc: `${BASE_RELEASE_URL}/cap1cena4video1.mp4`,
             videoCaption: "Cena 4 — Vídeo 1.",
             blocks: cap1Cena4Blocks,
             prevScene: {
@@ -760,8 +776,7 @@ export const CAP1_DATA: ChapterData = {
             paragraphs: cap1Cena5Blocks
                 .filter((b) => b.type === "text")
                 .flatMap((b) => b.paragraphs),
-            videoSrc:
-                "https://github.com/malveiracaiodev/EryonChronicles/releases/download/Cap1Videos/cap1cena5video1.mp4",
+            videoSrc: `${BASE_RELEASE_URL}/cap1cena5video1.mp4`,
             videoCaption: "Cena 5 — Vídeo 1.",
             blocks: cap1Cena5Blocks,
             prevScene: {
@@ -778,3 +793,6 @@ export const CAP1_CENA2_DATA: SceneData = CAP1_DATA.scenes[1];
 export const CAP1_CENA3_DATA: SceneData = CAP1_DATA.scenes[2];
 export const CAP1_CENA4_DATA: SceneData = CAP1_DATA.scenes[3];
 export const CAP1_CENA5_DATA: SceneData = CAP1_DATA.scenes[4];
+
+
+
