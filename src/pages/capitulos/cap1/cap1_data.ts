@@ -718,6 +718,24 @@ const cap1Cena5Blocks: SceneBlock[] = [
         title: "Cerco na Rua de Bohemian",
         src: `${BASE_RELEASE_URL}/cap1cena5video4.mp4`,
         caption: "Cena 5 — Vídeo 4."
+    },
+    {
+        id: "cap1-cena5-texto-5",
+        type: "text",
+        paragraphs: [
+            "Então pôs-se à frente o tenente que estava liderando o esquadrão. No ombro em seu uniforme havia uma pequena estrela, que diferenciava sua posição dos demais. E ele encarou os rapazes que vinham em sua direção.",
+            "— Vocês não têm o que fazer aqui, deem meia volta e vão embora! — disse o tenente.",
+            "— E quem é você para nos dizer o que fazer? — perguntou Caleb.",
+            "— Eu sou o tenente Jinsal, e se não querem ter problemas com o governo mundial obedeçam e saiam daqui! — respondeu rispidamente o tenente."
+        ]
+    },
+    {
+        id: "cap1-cena5-video-5",
+        type: "video",
+        sceneLabel: "Vídeo 5",
+        title: "Tenente Jinsal",
+        src: `${BASE_RELEASE_URL}/cap1cena5video5.mp4`,
+        caption: "Cena 5 — Vídeo 5."
     }
 ];
 
