@@ -683,6 +683,24 @@ const cap1Cena5Blocks: SceneBlock[] = [
         title: "Chegada a Bohemian e o bar Saquêjáh",
         src: `${BASE_RELEASE_URL}/cap1cena5video2.mp4`,
         caption: "Cena 5 — Vídeo 2."
+    },
+    {
+        id: "cap1-cena5-texto-3",
+        type: "text",
+        paragraphs: [
+            "Ao entrar no bar, foram recebidos por um senhor bem vestido que não parecia ser nativo.",
+            "— Nunca vi vocês pela região, estão de passagem? — perguntou o homem.",
+            "— Somos apenas viajantes, queríamos conhecer a cidade — respondeu Kylo, escondendo suas identidades para não gerar problemas para ninguém.",
+            "De repente, o radar detector que Kylo carregava disparou, e eles ouviram gritos vindos de fora do bar."
+        ]
+    },
+    {
+        id: "cap1-cena5-video-3",
+        type: "video",
+        sceneLabel: "Vídeo 3",
+        title: "O Radar Dispara em Saquêjáh",
+        src: `${BASE_RELEASE_URL}/cap1cena5video3.mp4`,
+        caption: "Cena 5 — Vídeo 3."
     }
 ];
 
@@ -783,24 +801,6 @@ export const CAP1_DATA: ChapterData = {
                 label: "Cena 4 • O Peso do Governo Mundial",
                 route: "/capitulos/cap1/cena4"
             },
-                {
-        id: "cap1-cena5-texto-3",
-        type: "text",
-        paragraphs: [
-            "Ao entrar no bar, foram recebidos por um senhor bem vestido que não parecia ser nativo.",
-            "— Nunca vi vocês pela região, estão de passagem? — perguntou o homem.",
-            "— Somos apenas viajantes, queríamos conhecer a cidade — respondeu Kylo, escondendo suas identidades para não gerar problemas para ninguém.",
-            "De repente, o radar detector que Kylo carregava disparou, e eles ouviram gritos vindos de fora do bar."
-        ]
-    },
-    {
-        id: "cap1-cena5-video-3",
-        type: "video",
-        sceneLabel: "Vídeo 3",
-        title: "O Radar Dispara em Saquêjáh",
-        src: `${BASE_RELEASE_URL}/cap1cena5video3.mp4`,
-        caption: "Cena 5 — Vídeo 3."
-    }
             nextScene: null
         }
     ]
@@ -811,6 +811,3 @@ export const CAP1_CENA2_DATA: SceneData = CAP1_DATA.scenes[1];
 export const CAP1_CENA3_DATA: SceneData = CAP1_DATA.scenes[2];
 export const CAP1_CENA4_DATA: SceneData = CAP1_DATA.scenes[3];
 export const CAP1_CENA5_DATA: SceneData = CAP1_DATA.scenes[4];
-
-
-
