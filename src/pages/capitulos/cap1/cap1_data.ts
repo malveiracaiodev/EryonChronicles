@@ -736,6 +736,30 @@ const cap1Cena5Blocks: SceneBlock[] = [
         title: "Tenente Jinsal",
         src: `${BASE_RELEASE_URL}/cap1cena5video5.mp4`,
         caption: "Cena 5 — Vídeo 5."
+    },
+    {
+        id: "cap1-cena5-texto-6",
+        type: "text",
+        paragraphs: [
+            "— O que cinco membros do governo mundial querem com uma pobre garotinha? — perguntou Kylo, tentando acalmar a situação.",
+            "— Já disse que não é da conta de vocês, deem meia volta e saiam daqui! — gritou o tenente Jinsal.",
+            "— Então é assim que o governo mundial age? — questionou Caleb.",
+            "O tenente viu então que eles não iriam ceder.",
+            "— Ela usou um poder não autorizado e deve responder por isso! — disse o tenente Jinsal.",
+            "— Tem alguma prova de que ela usou poder mágico? — perguntou Kylo.",
+            "A jovem gritou:",
+            "— Eu usei sim! Mas não vou me entregar! Eles levaram minha mãe e eu quero ela de volta!",
+            "Kylo sorriu.",
+            "— Assim fica difícil te ajudar, moça... — disse Kylo, rindo."
+        ]
+    },
+    {
+        id: "cap1-cena5-video-6",
+        type: "video",
+        sceneLabel: "Vídeo 6",
+        title: "Confissão e Impasse",
+        src: `${BASE_RELEASE_URL}/cap1cena5video6.mp4`,
+        caption: "Cena 5 — Vídeo 6."
     }
 ];
 
