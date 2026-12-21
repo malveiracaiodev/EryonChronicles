@@ -1,74 +1,112 @@
-import { useEffect } from "react";
-import { SceneNav } from "../../../components/SceneNav";
-import { CAP1_CENA5_DATA } from "./cap1_data";
-import "./cena.css";
+import React, { useEffect } from "react";
+import { Link } from "react-router-dom";
+import Header from "../../../components/header";
+import type { SceneBlock } from "../../../data/scene_types";
+import { SceneNav } from "../scene_nav";
+import { CAP1_CENA5_DATA, CAP1_DATA } from "./cap1_data";
+import "../cena.css";
 
-export default function Cap1Cena5() {
+const LAST_CHAPTER_STORAGE_KEY = "eryon_last_chapter";
+
+export function Cap1Cena5(): React.JSX.Element {
+    const chapterHeaderLabel = `Capítulo ${CAP1_DATA.number} • ${CAP1_DATA.title}`;
+    const blocks: SceneBlock[] = CAP1_CENA5_DATA.blocks ?? [];
+    const prevScene = CAP1_CENA5_DATA.prevScene ?? {
+        label: "Cena 4 • O Peso do Governo Mundial",
+        route: "/capitulos/cap1/cena4"
+    };
+
     useEffect(() => {
         try {
-            localStorage.setItem(
-                "eryon_last_chapter",
-                JSON.stringify({
-                    chapterId: "cap1",
-                    chapterNumber: 1,
-                    chapterTitle: "O Despertar de Eryon",
-                    sceneId: "cena5",
-                    sceneLabel: "Cena 5",
-                    sceneTitle: "Os Portões de Bohemian",
-                    route: "/capitulos/cap1/cena5",
-                    updatedAt: Date.now()
-                })
+            window.localStorage.setItem(
+                LAST_CHAPTER_STORAGE_KEY,
+                "/capitulos/cap1/cena5"
             );
         } catch {
-            // Ignora erro de storage em ambientes restritos
+            // Ignora falhas de acesso ao localStorage em modo restrito
         }
     }, []);
 
     return (
         <main className="cena-page">
-            <header className="cena-header">
-                <span className="cena-kicker">Capítulo 1 • Cena 5</span>
-                <h1>Os Portões de Bohemian</h1>
-            </header>
+            <Header />
 
-            <section className="cena-content">
-                {CAP1_CENA5_DATA.blocks.map((block) => {
-                    if (block.type === "text") {
+            <div className="cena-container">
+                <div className="cena-topbar">
+                    <Link to="/capitulos" className="cena-back-link">
+                        ← Capítulos
+                    </Link>
+                    <span className="cena-chapter-label">
+                        {chapterHeaderLabel}
+                    </span>
+                </div>
+
+                <header className="cena-header">
+                    <span className="cena-tag">{CAP1_CENA5_DATA.sceneLabel}</span>
+                    <h1 className="cena-title">{CAP1_CENA5_DATA.sceneTitle}</h1>
+                </header>
+
+                <section className="cena-blocks" aria-label="Conteúdo da cena 5">
+                    {blocks.map((block: SceneBlock) => {
+                        if (block.type === "text") {
+                            return (
+                                <div key={block.id} className="cena-text-block">
+                                    {block.paragraphs.map((paragraph: string, idx: number) => (
+                                        <p
+                                            key={`${block.id}-p-${idx}`}
+                                            className="cena-paragraph"
+                                        >
+                                            {paragraph}
+                                        </p>
+                                    ))}
+                                </div>
+                            );
+                        }
+
                         return (
-                            <div key={block.id} className="cena-text-block">
-                                {block.paragraphs.map((paragraph, index) => (
-                                    <p key={`${block.id}-${index}`}>{paragraph}</p>
-                                ))}
-                            </div>
+                            <figure key={block.id} className="cena-video-block">
+                                <div className="cena-video-header">
+                                    <span className="cena-scene-badge">
+                                        {block.sceneLabel}
+                                    </span>
+                                    <h2 className="cena-scene-title">
+                                        {block.title}
+                                    </h2>
+                                </div>
+
+                                {block.src ? (
+                                    <video
+                                        className="cena-video"
+                                        src={block.src}
+                                        controls
+                                        playsInline
+                                        preload="metadata"
+                                    />
+                                ) : (
+                                    <div className="cena-video-placeholder">
+                                        <p>
+                                            Animação de {block.sceneLabel} pronta para ser inserida.
+                                        </p>
+                                    </div>
+                                )}
+
+                                {block.caption && (
+                                    <figcaption className="cena-caption">
+                                        {block.caption}
+                                    </figcaption>
+                                )}
+                            </figure>
                         );
-                    }
+                    })}
+                </section>
 
-                    return (
-                        <figure key={block.id} className="cena-video-block">
-                            <figcaption className="cena-video-header">
-                                <span className="cena-video-label">{block.sceneLabel}</span>
-                                <strong>{block.title}</strong>
-                            </figcaption>
-                            <video
-                                className="cena-video"
-                                src={block.src}
-                                controls
-                                preload="metadata"
-                                playsInline
-                            />
-                            <p className="cena-caption">{block.caption}</p>
-                        </figure>
-                    );
-                })}
-            </section>
-
-            <SceneNav
-                prevScene={{
-                    label: "Cena 4 • O Peso do Governo Mundial",
-                    route: "/capitulos/cap1/cena4"
-                }}
-                nextScene={null}
-            />
+                <SceneNav
+                    prevScene={prevScene}
+                    nextScene={CAP1_CENA5_DATA.nextScene ?? null}
+                />
+            </div>
         </main>
     );
 }
+
+export default Cap1Cena5;
