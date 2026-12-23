@@ -760,6 +760,27 @@ const cap1Cena5Blocks: SceneBlock[] = [
         title: "Confissão e Impasse",
         src: `${BASE_RELEASE_URL}/cap1cena5video6.mp4`,
         caption: "Cena 5 — Vídeo 6."
+    },
+    {
+        id: "cap1-cena5-texto-7",
+        type: "text",
+        paragraphs: [
+            "Então o tenente recuou e segurou a garota.",
+            "— Vocês querem mesmo se opor ao governo mundial? — perguntou o tenente Jinsal com um sorriso maldoso no rosto.",
+            "Os quatro soldados que estavam atrás se posicionaram na frente do tenente e se prepararam para o combate.",
+            "Kylo sacou então sua nova katana pela primeira vez, mas antes que pudesse dizer algo, Caleb se pôs na sua frente e disse:",
+            "— Não sei o que vocês acham que estão fazendo, mas isso é uma falta de respeito com a moça e ainda uma clara opressão da liberdade.",
+            "Seus olhos ficaram azuis brilhantes e suas mãos se envolveram de uma energia azul.",
+            "— O que é isso? Por que o radar não o detecta? — exclamou o tenente Jinsal, enfurecido. — ATAQUEM! — ordenou ele aos soldados, que sacaram suas espadas básicas e foram em direção a Caleb prontos para atacá-lo."
+        ]
+    },
+    {
+        id: "cap1-cena5-video-7",
+        type: "video",
+        sceneLabel: "Vídeo 7",
+        title: "Chamas Azuis e o Primeiro Ataque",
+        src: `${BASE_RELEASE_URL}/cap1cena5video7.mp4`,
+        caption: "Cena 5 — Vídeo 7."
     }
 ];
 
