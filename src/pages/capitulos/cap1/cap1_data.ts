@@ -781,6 +781,23 @@ const cap1Cena5Blocks: SceneBlock[] = [
         title: "Chamas Azuis e o Primeiro Ataque",
         src: `${BASE_RELEASE_URL}/cap1cena5video7.mp4`,
         caption: "Cena 5 — Vídeo 7."
+    },
+    {
+        id: "cap1-cena5-texto-8",
+        type: "text",
+        paragraphs: [
+            "A luta contra os quatro soldados não demorou; percebia-se que Caleb e Kylo estavam em um nível acima, mesmo em meio à desvantagem.",
+            "As chamas azuis de Caleb se tornaram uma aura que cobria seu corpo e fortalecia seus golpes, mas também se tornavam uma proteção contra os ataques inimigos.",
+            "Kylo, por sua vez, tinha uma ótima habilidade com o uso de uma katana e, mesmo em sua primeira batalha utilizando a Dark Tsurugi IV, sentiu uma ligação com a katana."
+        ]
+    },
+    {
+        id: "cap1-cena5-video-8",
+        type: "video",
+        sceneLabel: "Vídeo 8",
+        title: "Aura Azul e a Ligação com a Dark Tsurugi IV",
+        src: `${BASE_RELEASE_URL}/cap1cena5video8.mp4`,
+        caption: "Cena 5 — Vídeo 8."
     }
 ];
 
