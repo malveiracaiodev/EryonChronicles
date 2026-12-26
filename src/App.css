@@ -190,3 +190,181 @@
     transform: none;
   }
 }
+/* Páginas da história */
+
+.story-page {
+  min-height: 100vh;
+  background: #eef4fa;
+  color: #17334d;
+}
+
+.story-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1.25rem clamp(1rem, 5vw, 5rem);
+  background: #10365a;
+  color: #fff;
+}
+
+.chapter-library,
+.chapter-details,
+.story-reader {
+  width: min(100%, 68rem);
+  box-sizing: border-box;
+  margin: 0 auto;
+  padding: clamp(2rem, 6vw, 5rem)
+    clamp(1.25rem, 5vw, 4rem);
+}
+
+.chapter-library h1,
+.story-reader h1 {
+  font-size: clamp(2.5rem, 7vw, 5rem);
+  line-height: 1.05;
+  letter-spacing: -0.05em;
+  margin: 0.75rem 0;
+}
+
+.chapter-library .eyebrow,
+.chapter-details .eyebrow,
+.story-reader .eyebrow {
+  color: #276ca4;
+}
+
+.library-description {
+  color: #526b80;
+  line-height: 1.6;
+}
+
+/* Capa do capítulo */
+
+.chapter-cover {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  min-height: 26rem;
+  margin-top: 2rem;
+  padding: clamp(1.5rem, 5vw, 4rem);
+  box-sizing: border-box;
+  border-radius: 1.25rem;
+  overflow: hidden;
+  color: #fff;
+  background:
+    linear-gradient(
+      0deg,
+      rgba(5, 20, 40, 0.96),
+      rgba(5, 20, 40, 0.12)
+    ),
+    url('/media/home/hero.png') center / cover;
+}
+
+.chapter-cover-content h2,
+.chapter-opening h1 {
+  font-size: clamp(2.5rem, 7vw, 5rem);
+  letter-spacing: -0.05em;
+  line-height: 1;
+  margin: 0.75rem 0;
+}
+
+.chapter-cover-content p,
+.chapter-opening-content p {
+  max-width: 34rem;
+  line-height: 1.6;
+}
+
+/* Abertura do capítulo */
+
+.chapter-opening {
+  display: flex;
+  align-items: flex-end;
+  min-height: 65vh;
+  box-sizing: border-box;
+  padding: clamp(2rem, 6vw, 5rem);
+  color: #fff;
+  background:
+    linear-gradient(
+      0deg,
+      rgba(5, 20, 40, 0.95),
+      rgba(5, 20, 40, 0.15)
+    ),
+    url('/media/home/hero.png') center / cover;
+}
+
+/* Lista de cenas */
+
+.scene-link {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1.25rem;
+  margin: 1.5rem 0;
+  border: 1px solid #cbdfee;
+  border-radius: 1rem;
+  background: #fff;
+  color: #17334d;
+}
+
+.scene-link span:first-child {
+  color: #276ca4;
+  font-size: 0.85rem;
+}
+
+.scene-link span:last-child {
+  margin-left: auto;
+}
+
+.secondary-button {
+  display: inline-flex;
+  padding: 0.8rem 1.25rem;
+  border: 1px solid #b4cbdd;
+  border-radius: 999px;
+  color: #17334d;
+  font-weight: 600;
+}
+
+/* Leitor */
+
+.story-reader {
+  max-width: 48rem;
+}
+
+.reader-intro {
+  font-size: 1.15rem;
+  line-height: 1.8;
+}
+
+.reader-status {
+  color: #526b80;
+  font-style: italic;
+}
+
+.reader-navigation {
+  margin-top: 3rem;
+}
+
+.chapter-card .primary-button {
+  margin-top: 1rem;
+}
+
+/* Celular */
+
+@media (max-width: 600px) {
+  .chapter-cover {
+    min-height: 24rem;
+    background-position: center, left center;
+  }
+
+  .chapter-opening {
+    min-height: 55vh;
+    background-position: center, left center;
+  }
+
+  .story-header {
+    font-size: 0.9rem;
+  }
+
+  .scene-link {
+    flex-wrap: wrap;
+  }
+}
