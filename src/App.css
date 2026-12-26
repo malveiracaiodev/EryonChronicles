@@ -1,13 +1,29 @@
 .hero {
+  position: relative;
+  isolation: isolate;
   min-height: 92vh;
   min-height: 92svh;
   display: flex;
   flex-direction: column;
   color: #fff;
-  background:
-    radial-gradient(ellipse at 78% 25%, #a9e7ff 0%, transparent 35%),
-    linear-gradient(155deg, #197ac2 0%, #145b99 48%, #102f59 100%);
+
+  background-color: #123858;
+  background-image:
+    linear-gradient(
+      180deg,
+      rgba(5, 24, 48, 0.45) 0%,
+      rgba(5, 24, 48, 0.18) 35%,
+      rgba(5, 24, 48, 0.35) 70%,
+      rgba(5, 24, 48, 0.65) 100%
+    ),
+    url('/media/home/hero.png');
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
 }
+
+/* Navegação */
 
 .header {
   display: flex;
@@ -15,18 +31,22 @@
   justify-content: space-between;
   gap: 1rem;
   padding: 1.25rem clamp(1rem, 5vw, 5rem);
+  color: #fff;
+  text-shadow: 0 2px 8px rgba(0, 20, 45, 0.65);
 }
 
 .brand {
   font-weight: 800;
   letter-spacing: -0.04em;
-  font-size: 1.2rem;
+  font-size: clamp(1rem, 2.5vw, 1.5rem);
 }
 
 .header nav {
   font-size: 0.95rem;
   font-weight: 600;
 }
+
+/* Apresentação principal */
 
 .hero-content {
   flex: 1;
@@ -36,6 +56,7 @@
   justify-content: center;
   text-align: center;
   padding: 4rem 1.25rem 6rem;
+  text-shadow: 0 3px 16px rgba(0, 20, 45, 0.7);
 }
 
 .eyebrow {
@@ -46,7 +67,7 @@
 }
 
 .hero h1 {
-  margin: 1rem 0;
+  margin: 1.25rem 0;
   font-size: clamp(3.2rem, 9vw, 7.5rem);
   line-height: 0.95;
   letter-spacing: -0.06em;
@@ -62,25 +83,41 @@
   max-width: 34rem;
   font-size: clamp(1rem, 2vw, 1.3rem);
   line-height: 1.6;
-  color: #e4f4ff;
+  color: #fff;
 }
+
+/* Botão principal */
 
 .primary-button {
   display: inline-flex;
   align-items: center;
   gap: 0.75rem;
   margin-top: 2rem;
-  padding: 0.9rem 1.5rem;
+  padding: 1rem 1.75rem;
   border-radius: 999px;
   background: #ffda83;
   color: #17334d;
   font-weight: 750;
+  text-shadow: none;
+  box-shadow: 0 6px 24px rgba(0, 20, 45, 0.3);
+  transition: transform 180ms ease;
 }
 
+.primary-button:hover {
+  transform: translateY(-3px);
+}
+
+/* Capítulos */
+
 .chapters {
-  max-width: 64rem;
+  max-width: 68rem;
   margin: 0 auto;
   padding: 4rem clamp(1.25rem, 5vw, 4rem);
+}
+
+.chapters > .eyebrow,
+.chapters > h2 {
+  text-align: center;
 }
 
 .chapters .eyebrow {
@@ -88,26 +125,28 @@
 }
 
 .chapters h2 {
-  margin: 0.5rem 0 1.5rem;
-  font-size: clamp(2rem, 5vw, 3rem);
+  margin: 0.75rem 0 2rem;
+  font-size: clamp(2rem, 5vw, 3.5rem);
 }
 
 .chapter-card {
-  padding: 1.5rem;
-  border: 1px solid #cbdfee;
+  padding: clamp(1.5rem, 4vw, 3rem);
   border-radius: 1rem;
-  background: #fff;
+  background: linear-gradient(135deg, #17466b, #081c31);
+  color: #fff;
 }
 
 .chapter-number {
-  color: #276ca4;
+  color: #8cdaff;
   font-weight: 700;
   font-size: 0.85rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
 }
 
 .chapter-card h3 {
   margin: 0.5rem 0;
-  font-size: 1.6rem;
+  font-size: 1.8rem;
 }
 
 .chapter-card p {
@@ -117,6 +156,31 @@
 .chapter-status {
   display: inline-block;
   margin-top: 1rem;
-  color: #526b80;
+  padding: 0.35rem 0.8rem;
+  border-radius: 999px;
+  background: #245579;
+  color: #d9f1ff;
   font-size: 0.85rem;
+}
+
+/* Celular */
+
+@media (max-width: 600px) {
+  .hero {
+    background-position: center, 38% center;
+  }
+
+  .hero-content {
+    padding: 3rem 1rem 5rem;
+  }
+
+  .hero h1 {
+    font-size: clamp(2.8rem, 12vw, 4rem);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .primary-button {
+    transition: none;
+  }
 }
