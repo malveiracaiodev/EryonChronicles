@@ -90,6 +90,7 @@
 .primary-button {
   display: inline-flex;
   align-items: center;
+  justify-content: center;
   gap: 0.75rem;
   margin-top: 2rem;
   padding: 1rem 1.75rem;
@@ -171,27 +172,30 @@
 
   .hero-content {
     justify-content: flex-start;
-    padding: clamp(1.5rem, 5svh, 3rem) 1rem
+    padding: 0.75rem 1rem
       max(2rem, env(safe-area-inset-bottom));
   }
 
+  .hero-content .eyebrow {
+    font-size: 0.7rem;
+    letter-spacing: 0.14em;
+  }
+
   .hero h1 {
-    font-size: clamp(2.8rem, 12vw, 4rem);
-    margin: 0.75rem 0;
+    font-size: clamp(2.3rem, 9vw, 3.4rem);
+    margin: 0.6rem 0;
   }
 
   .hero-description {
-    max-width: 26rem;
-    font-size: 1rem;
-    line-height: 1.45;
-  }
-
-  .primary-button {
-    margin-top: auto;
+    max-width: 24rem;
+    margin: 0.25rem 0 0;
+    font-size: 0.95rem;
+    line-height: 1.4;
   }
 
   .hero-content .primary-button {
-    margin-top: clamp(3rem, 24svh, 14rem);
+    margin-top: auto;
+    padding: 0.9rem 1.5rem;
   }
 }
 
