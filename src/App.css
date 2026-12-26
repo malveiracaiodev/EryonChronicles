@@ -17,6 +17,7 @@
       rgba(5, 24, 48, 0.65) 100%
     ),
     url('/media/home/hero.png');
+
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
@@ -90,7 +91,6 @@
 .primary-button {
   display: inline-flex;
   align-items: center;
-  justify-content: center;
   gap: 0.75rem;
   margin-top: 2rem;
   padding: 1rem 1.75rem;
@@ -171,31 +171,11 @@
   }
 
   .hero-content {
-    justify-content: flex-start;
-    padding: 0.75rem 1rem
-      max(2rem, env(safe-area-inset-bottom));
-  }
-
-  .hero-content .eyebrow {
-    font-size: 0.7rem;
-    letter-spacing: 0.14em;
+    padding: 3rem 1rem 5rem;
   }
 
   .hero h1 {
-    font-size: clamp(2.3rem, 9vw, 3.4rem);
-    margin: 0.6rem 0;
-  }
-
-  .hero-description {
-    max-width: 24rem;
-    margin: 0.25rem 0 0;
-    font-size: 0.95rem;
-    line-height: 1.4;
-  }
-
-  .hero-content .primary-button {
-    margin-top: auto;
-    padding: 0.9rem 1.5rem;
+    font-size: clamp(2.8rem, 12vw, 4rem);
   }
 }
 
