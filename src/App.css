@@ -167,7 +167,7 @@
 
 @media (max-width: 600px) {
   .hero {
-    background-position: center, 38% center;
+    background-position: center, left center;
   }
 
   .hero-content {
@@ -179,8 +179,14 @@
   }
 }
 
+/* Acessibilidade */
+
 @media (prefers-reduced-motion: reduce) {
   .primary-button {
     transition: none;
+  }
+
+  .primary-button:hover {
+    transform: none;
   }
 }
