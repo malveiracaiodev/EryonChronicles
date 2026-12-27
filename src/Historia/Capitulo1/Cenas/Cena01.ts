@@ -27,5 +27,24 @@ export const cena01: Cena = {
         `Lá, o mundo se abriu diante de seus olhos: o oceano infinito se estendia até onde a vista alcançava. Ao olhar para trás, Caleb viu a cidade como uma imensa cratera redonda, separada do restante da terra. Um mundo dentro de outro mundo.`,
       ],
     },
+    {
+      tipo: 'texto',
+      paragrafos: [
+        `Caleb estava em cima da cratera, observando as ruínas de cima, ele se vira e vê o oceano, como se a ilha tivesse se dividido de um continente.`,
+        `Olhando para um lado da ilha viam-se destroços de um navio de guerra. Caleb caminha até lá e vê um símbolo em um pedaço dos destroços.`,
+      ],
+    },
+    {
+      tipo: 'video',
+      src: 'https://github.com/malveiracaiodev/EryonChronicles/releases/download/Cap1/1cap1cena1video2.mp4',
+      poster: 'media/capitulo-01/cena-01-video2-poster.svg',
+      legenda: 'Os destroços e o símbolo.',
+    },
+    {
+      tipo: 'texto',
+      paragrafos: [
+        `Mais a frente, ele vê um pequeno veleiro ainda boiando, o empurra para o mar e começa sua viagem.`,
+      ],
+    },
   ],
 }
