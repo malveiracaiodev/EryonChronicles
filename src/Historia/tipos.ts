@@ -1,24 +1,12 @@
 
-export type BlocoCena =
-  | {
-      tipo: "video";
-      src: string;
-      legenda?: string;
-    }
-  | {
-      tipo: "narracao";
-      texto: string;
-    }
-  | {
-      tipo: "dialogo";
-      personagem: string;
-      texto: string;
-    };
-
 export interface Cena {
   id: string;
   titulo: string;
-  blocos: BlocoCena[];
+  narrativa: string[];
+  video?: {
+    src: string;
+    legenda?: string;
+  };
 }
 
 export interface Capitulo {
