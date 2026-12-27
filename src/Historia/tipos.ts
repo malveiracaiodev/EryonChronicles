@@ -11,6 +11,7 @@ export interface Cena {
 
 export interface Capitulo {
   id: string;
+  numero: number;
   titulo: string;
   descricao?: string;
   cenas: Cena[];
