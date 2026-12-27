@@ -1,370 +1,638 @@
-.hero {
-  position: relative;
-  isolation: isolate;
-  min-height: 92vh;
-  min-height: 92svh;
+.page {
+  min-height: 100vh;
   display: flex;
   flex-direction: column;
-  color: #fff;
-
-  background-color: #123858;
-  background-image:
-    linear-gradient(
-      180deg,
-      rgba(5, 24, 48, 0.45) 0%,
-      rgba(5, 24, 48, 0.18) 35%,
-      rgba(5, 24, 48, 0.35) 70%,
-      rgba(5, 24, 48, 0.65) 100%
-    ),
-    url('/media/home/hero.png');
-
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
 }
 
-/* Navegação */
+.page > main {
+  flex: 1;
+}
 
-.header {
+/* Cabeçalho e rodapé */
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 20;
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 1rem;
-  padding: 1.25rem clamp(1rem, 5vw, 5rem);
-  color: #fff;
-  text-shadow: 0 2px 8px rgba(0, 20, 45, 0.65);
+  padding: 0.9rem clamp(1rem, 5vw, 4rem);
+  background: rgba(5, 13, 29, 0.88);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--line);
 }
 
 .brand {
-  font-weight: 800;
-  letter-spacing: -0.04em;
-  font-size: clamp(1rem, 2.5vw, 1.5rem);
+  font-weight: 850;
+  letter-spacing: -0.03em;
+  font-size: clamp(1.05rem, 2.5vw, 1.4rem);
+  white-space: nowrap;
 }
 
-.header nav {
-  font-size: 0.95rem;
-  font-weight: 600;
+.brand span {
+  color: var(--gold);
 }
 
-/* Apresentação principal */
-
-.hero-content {
-  flex: 1;
+.site-header nav,
+.site-footer nav {
   display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  text-align: center;
-  padding: 4rem 1.25rem 6rem;
-  text-shadow: 0 3px 16px rgba(0, 20, 45, 0.7);
+  gap: clamp(0.9rem, 3vw, 1.8rem);
+  font-weight: 650;
+  font-size: 0.95rem;
 }
+
+.site-header nav a,
+.site-footer nav a {
+  color: var(--ink-soft);
+}
+
+.site-header nav a:hover,
+.site-footer nav a:hover {
+  color: var(--gold);
+}
+
+.site-footer {
+  padding: 2.5rem clamp(1rem, 5vw, 4rem);
+  border-top: 1px solid var(--line);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem 2.5rem;
+  color: var(--ink-soft);
+}
+
+.site-footer p:nth-child(2) {
+  flex: 1;
+  min-width: 14rem;
+  line-height: 1.55;
+}
+
+/* Elementos comuns */
 
 .eyebrow {
-  font-size: 0.8rem;
-  font-weight: 700;
-  letter-spacing: 0.18em;
+  font-size: 0.78rem;
+  font-weight: 750;
+  letter-spacing: 0.2em;
   text-transform: uppercase;
+  color: var(--blue);
+}
+
+.eyebrow-gold {
+  color: var(--gold);
+}
+
+.primary-button,
+.ghost-button,
+.secondary-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.95rem 1.6rem;
+  border-radius: 999px;
+  font-weight: 750;
+  transition: transform 180ms ease, background 180ms ease;
+}
+
+.primary-button {
+  background: var(--gold);
+  color: var(--gold-ink);
+  box-shadow: 0 8px 28px rgba(255, 190, 70, 0.22);
+}
+
+.primary-button:hover {
+  transform: translateY(-2px);
+}
+
+.ghost-button {
+  border: 1px solid rgba(255, 255, 255, 0.55);
+  color: #fff;
+  background: rgba(5, 13, 29, 0.35);
+}
+
+.ghost-button.dark {
+  border-color: var(--line);
+  color: var(--ink);
+}
+
+.ghost-button:hover,
+.secondary-button:hover {
+  border-color: var(--gold);
+  color: var(--gold);
+}
+
+.secondary-button {
+  margin-top: 1.75rem;
+  padding: 0.8rem 1.4rem;
+  border: 1px solid var(--line);
+  color: var(--ink);
+}
+
+.section {
+  width: min(100%, 72rem);
+  margin: 0 auto;
+  padding: clamp(2.5rem, 7vw, 4.5rem) clamp(1.25rem, 5vw, 3rem);
+}
+
+.section > h2 {
+  margin: 0.6rem 0 1.75rem;
+  font-size: clamp(1.9rem, 5vw, 3rem);
+  letter-spacing: -0.03em;
+}
+
+.page-top {
+  padding-top: clamp(2.5rem, 7vw, 4rem);
+}
+
+.page-title {
+  margin: 0.6rem 0 0.9rem;
+  font-size: clamp(2.4rem, 7vw, 4.2rem);
+  line-height: 1.02;
+  letter-spacing: -0.04em;
+}
+
+.page-lead {
+  max-width: 38rem;
+  color: var(--ink-soft);
+  font-size: 1.08rem;
+  line-height: 1.65;
+  margin-bottom: 2.25rem;
+}
+
+/* Hero da home */
+
+.hero {
+  min-height: min(88svh, 56rem);
+  display: flex;
+  align-items: flex-end;
+  background-size: cover;
+  background-position: center;
+  color: #fff;
+}
+
+.hero-content {
+  width: min(100%, 72rem);
+  margin: 0 auto;
+  padding: clamp(3rem, 9vw, 6rem) clamp(1.25rem, 5vw, 3rem);
+  text-shadow: 0 3px 18px rgba(0, 10, 30, 0.75);
 }
 
 .hero h1 {
-  margin: 1.25rem 0;
-  font-size: clamp(3.2rem, 9vw, 7.5rem);
-  line-height: 0.95;
-  letter-spacing: -0.06em;
+  margin: 1rem 0;
+  font-size: clamp(3.2rem, 10vw, 7rem);
+  line-height: 0.94;
+  letter-spacing: -0.05em;
   font-weight: 900;
 }
 
 .hero h1 span {
-  display: block;
-  color: #ffda83;
+  color: var(--gold);
 }
 
 .hero-description {
-  max-width: 34rem;
-  font-size: clamp(1rem, 2vw, 1.3rem);
-  line-height: 1.6;
-  color: #fff;
+  max-width: 36rem;
+  font-size: clamp(1.02rem, 2.2vw, 1.25rem);
+  line-height: 1.65;
 }
 
-/* Botão principal */
-
-.primary-button {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.75rem;
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.9rem;
   margin-top: 2rem;
-  padding: 1rem 1.75rem;
-  border-radius: 999px;
-  background: #ffda83;
-  color: #17334d;
-  font-weight: 750;
-  text-shadow: none;
-  box-shadow: 0 6px 24px rgba(0, 20, 45, 0.3);
-  transition: transform 180ms ease;
-}
-
-.primary-button:hover {
-  transform: translateY(-3px);
 }
 
 /* Capítulos */
 
-.chapters {
-  max-width: 68rem;
-  margin: 0 auto;
-  padding: 4rem clamp(1.25rem, 5vw, 4rem);
-}
-
-.chapters > .eyebrow,
-.chapters > h2 {
-  text-align: center;
-}
-
-.chapters .eyebrow {
-  color: #276ca4;
-}
-
-.chapters h2 {
-  margin: 0.75rem 0 2rem;
-  font-size: clamp(2rem, 5vw, 3.5rem);
+.chapter-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr));
+  gap: 1.5rem;
 }
 
 .chapter-card {
-  padding: clamp(1.5rem, 4vw, 3rem);
-  border-radius: 1rem;
-  background: linear-gradient(135deg, #17466b, #081c31);
-  color: #fff;
-}
-
-.chapter-number {
-  color: #8cdaff;
-  font-weight: 700;
-  font-size: 0.85rem;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-}
-
-.chapter-card h3 {
-  margin: 0.5rem 0;
-  font-size: 1.8rem;
-}
-
-.chapter-card p {
-  line-height: 1.6;
-}
-
-.chapter-status {
-  display: inline-block;
-  margin-top: 1rem;
-  padding: 0.35rem 0.8rem;
-  border-radius: 999px;
-  background: #245579;
-  color: #d9f1ff;
-  font-size: 0.85rem;
-}
-
-/* Celular */
-
-@media (max-width: 600px) {
-  .hero {
-    background-position: center, left center;
-  }
-
-  .hero-content {
-    padding: 3rem 1rem 5rem;
-  }
-
-  .hero h1 {
-    font-size: clamp(2.8rem, 12vw, 4rem);
-  }
-}
-
-/* Acessibilidade */
-
-@media (prefers-reduced-motion: reduce) {
-  .primary-button {
-    transition: none;
-  }
-
-  .primary-button:hover {
-    transform: none;
-  }
-}
-/* Páginas da história */
-
-.story-page {
-  min-height: 100vh;
-  background: #eef4fa;
-  color: #17334d;
-}
-
-.story-header {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 1rem;
-  padding: 1.25rem clamp(1rem, 5vw, 5rem);
-  background: #10365a;
-  color: #fff;
-}
-
-.chapter-library,
-.chapter-details,
-.story-reader {
-  width: min(100%, 68rem);
-  box-sizing: border-box;
-  margin: 0 auto;
-  padding: clamp(2rem, 6vw, 5rem)
-    clamp(1.25rem, 5vw, 4rem);
-}
-
-.chapter-library h1,
-.story-reader h1 {
-  font-size: clamp(2.5rem, 7vw, 5rem);
-  line-height: 1.05;
-  letter-spacing: -0.05em;
-  margin: 0.75rem 0;
-}
-
-.chapter-library .eyebrow,
-.chapter-details .eyebrow,
-.story-reader .eyebrow {
-  color: #276ca4;
-}
-
-.library-description {
-  color: #526b80;
-  line-height: 1.6;
-}
-
-/* Capa do capítulo */
-
-.chapter-cover {
-  position: relative;
-  display: flex;
-  align-items: flex-end;
-  min-height: 26rem;
-  margin-top: 2rem;
-  padding: clamp(1.5rem, 5vw, 4rem);
-  box-sizing: border-box;
-  border-radius: 1.25rem;
   overflow: hidden;
-  color: #fff;
-  background:
-    linear-gradient(
-      0deg,
-      rgba(5, 20, 40, 0.96),
-      rgba(5, 20, 40, 0.12)
-    ),
-    url('/media/home/hero.png') center / cover;
+  border: 1px solid var(--line);
+  border-radius: 1.25rem;
+  background: var(--card);
 }
 
-.chapter-cover-content h2,
-.chapter-opening h1 {
-  font-size: clamp(2.5rem, 7vw, 5rem);
-  letter-spacing: -0.05em;
-  line-height: 1;
-  margin: 0.75rem 0;
+.chapter-card-cover {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 8;
+  object-fit: cover;
 }
 
-.chapter-cover-content p,
-.chapter-opening-content p {
-  max-width: 34rem;
-  line-height: 1.6;
+.chapter-card-body {
+  padding: clamp(1.4rem, 4vw, 2.2rem);
 }
 
-/* Abertura do capítulo */
+.chapter-card-body h3 {
+  margin: 0.45rem 0 0.7rem;
+  font-size: 1.9rem;
+  letter-spacing: -0.02em;
+}
 
-.chapter-opening {
+.chapter-card-body p {
+  color: var(--ink-soft);
+  line-height: 1.65;
+}
+
+.chapter-card-meta {
+  margin-top: 0.9rem;
+  font-size: 0.88rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--blue) !important;
+}
+
+.chapter-card .primary-button {
+  margin-top: 1.4rem;
+}
+
+/* Personagens e mundo na home */
+
+.people-grid,
+.world-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+  gap: 1.25rem;
+}
+
+.person-card,
+.world-card {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 1.1rem;
+  background: var(--card);
+}
+
+.person-card img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: top;
+}
+
+.world-card img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+}
+
+.person-card-name,
+.world-card-name {
+  display: block;
+  padding: 1rem 1.15rem 0;
+  font-size: 1.25rem;
+  font-weight: 800;
+}
+
+.person-card-title,
+.world-card-title {
+  display: block;
+  padding: 0.25rem 1.15rem 1.15rem;
+  color: var(--ink-soft);
+}
+
+.person-card:hover,
+.world-card:hover {
+  border-color: rgba(255, 218, 131, 0.6);
+}
+
+/* Página do capítulo */
+
+.chapter-hero {
+  min-height: 62svh;
   display: flex;
   align-items: flex-end;
-  min-height: 65vh;
-  box-sizing: border-box;
-  padding: clamp(2rem, 6vw, 5rem);
+  background-color: var(--bg-2);
+  background-size: cover;
+  background-position: center;
   color: #fff;
-  background:
-    linear-gradient(
-      0deg,
-      rgba(5, 20, 40, 0.95),
-      rgba(5, 20, 40, 0.15)
-    ),
-    url('/media/home/hero.png') center / cover;
 }
 
-/* Lista de cenas */
+.chapter-hero-content {
+  width: min(100%, 72rem);
+  margin: 0 auto;
+  padding: clamp(2.5rem, 8vw, 5rem) clamp(1.25rem, 5vw, 3rem);
+  text-shadow: 0 3px 16px rgba(0, 10, 30, 0.8);
+}
+
+.chapter-hero h1 {
+  margin: 0.7rem 0;
+  font-size: clamp(2.8rem, 8vw, 5.5rem);
+  line-height: 0.98;
+  letter-spacing: -0.04em;
+}
+
+.chapter-hero p {
+  max-width: 36rem;
+  line-height: 1.65;
+  font-size: 1.08rem;
+}
+
+.chapter-hero .primary-button {
+  margin-top: 1.8rem;
+}
+
+.scene-list {
+  display: grid;
+  gap: 1rem;
+}
 
 .scene-link {
   display: flex;
   align-items: center;
-  gap: 1rem;
-  padding: 1.25rem;
-  margin: 1.5rem 0;
-  border: 1px solid #cbdfee;
-  border-radius: 1rem;
-  background: #fff;
-  color: #17334d;
+  gap: 1.2rem;
+  padding: 1rem;
+  border: 1px solid var(--line);
+  border-radius: 1.1rem;
+  background: var(--card);
 }
 
-.scene-link span:first-child {
-  color: #276ca4;
-  font-size: 0.85rem;
+.scene-link img {
+  width: 7.5rem;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  border-radius: 0.7rem;
+  flex: none;
 }
 
-.scene-link span:last-child {
+.scene-link-text {
+  display: grid;
+  gap: 0.25rem;
+  color: var(--ink-soft);
+  line-height: 1.5;
+}
+
+.scene-link-number {
+  color: var(--blue);
+  font-size: 0.8rem;
+  font-weight: 750;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.scene-link-text strong {
+  color: var(--ink);
+  font-size: 1.3rem;
+}
+
+.scene-link > span:last-child {
   margin-left: auto;
+  color: var(--gold);
+  font-size: 1.3rem;
 }
 
-.secondary-button {
-  display: inline-flex;
-  padding: 0.8rem 1.25rem;
-  border: 1px solid #b4cbdd;
-  border-radius: 999px;
-  color: #17334d;
-  font-weight: 600;
+.scene-link:hover {
+  border-color: rgba(255, 218, 131, 0.6);
 }
 
 /* Leitor */
 
-.story-reader {
-  max-width: 48rem;
+.reading-progress {
+  position: sticky;
+  top: 3.55rem;
+  z-index: 15;
+  height: 4px;
+  background: rgba(140, 180, 225, 0.18);
 }
 
-.reader-intro {
-  font-size: 1.15rem;
-  line-height: 1.8;
+.reading-progress span {
+  display: block;
+  height: 100%;
+  background: linear-gradient(90deg, var(--blue), var(--gold));
+  transform-origin: left;
 }
 
-.reader-status {
-  color: #526b80;
-  font-style: italic;
+.reader {
+  width: min(100%, 46rem);
+  margin: 0 auto;
+  padding: clamp(2.5rem, 7vw, 4.5rem) clamp(1.25rem, 5vw, 2rem)
+    clamp(3rem, 8vw, 5rem);
+}
+
+.reader h1 {
+  margin: 0.7rem 0;
+  font-size: clamp(2.4rem, 7vw, 4rem);
+  line-height: 1.02;
+  letter-spacing: -0.04em;
+}
+
+.reader-lead {
+  color: var(--ink-soft);
+  font-size: 1.1rem;
+  line-height: 1.65;
+  padding-bottom: 1.6rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.reader-text {
+  padding: 1.4rem 0 0.4rem;
+}
+
+.reader-text p {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(1.12rem, 2.6vw, 1.28rem);
+  line-height: 1.85;
+  color: #f2f7fd;
+  margin-bottom: 1.5rem;
+}
+
+.reader-media {
+  margin: 1.6rem 0 2rem;
+}
+
+.reader-media video,
+.reader-media img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 1rem;
+  border: 1px solid var(--line);
+  background: #02060f;
+  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.45);
+}
+
+.reader-media figcaption {
+  margin-top: 0.75rem;
+  text-align: center;
+  color: var(--ink-soft);
+  font-size: 0.92rem;
+}
+
+.scene-end-card {
+  margin-top: 2.5rem;
+  padding: clamp(1.6rem, 5vw, 2.6rem);
+  border: 1px solid rgba(255, 218, 131, 0.35);
+  border-radius: 1.25rem;
+  background:
+    radial-gradient(600px 260px at 50% -20%, rgba(255, 190, 70, 0.16), transparent 65%),
+    var(--card);
+  text-align: center;
+}
+
+.scene-end-card h2 {
+  margin: 0.7rem 0;
+  font-size: clamp(1.5rem, 4.5vw, 2.1rem);
+  letter-spacing: -0.02em;
+}
+
+.scene-end-card p {
+  color: var(--ink-soft);
+  line-height: 1.65;
+  max-width: 32rem;
+  margin: 0 auto;
+}
+
+.scene-end-card .primary-button {
+  margin-top: 1.6rem;
+}
+
+.scene-end-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.9rem;
+  margin-top: 1.6rem;
+}
+
+.scene-end-actions .primary-button {
+  margin-top: 0;
 }
 
 .reader-navigation {
-  margin-top: 3rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: 2rem;
 }
 
-.chapter-card .primary-button {
-  margin-top: 1rem;
+.reader-navigation .secondary-button {
+  margin-top: 0;
+}
+
+/* Personagens e mundo */
+
+.character-list,
+.place-list {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.character-card,
+.place-card {
+  display: grid;
+  grid-template-columns: minmax(0, 17rem) 1fr;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 1.25rem;
+  background: var(--card);
+}
+
+.character-card img {
+  width: 100%;
+  height: 100%;
+  min-height: 20rem;
+  object-fit: cover;
+  object-position: top;
+}
+
+.place-card img {
+  width: 100%;
+  height: 100%;
+  min-height: 16rem;
+  object-fit: cover;
+}
+
+.character-card-mystery {
+  display: grid;
+  place-items: center;
+  min-height: 20rem;
+  font-size: 6rem;
+  font-weight: 900;
+  color: rgba(87, 182, 255, 0.5);
+  background:
+    radial-gradient(320px 320px at 50% 40%, rgba(37, 99, 180, 0.45), transparent 70%),
+    var(--bg-2);
+}
+
+.character-card-body,
+.place-card-body {
+  padding: clamp(1.5rem, 4vw, 2.6rem);
+  align-self: center;
+}
+
+.character-card-body h2,
+.place-card-body h2 {
+  margin: 0.5rem 0 0.8rem;
+  font-size: clamp(1.8rem, 4.5vw, 2.6rem);
+  letter-spacing: -0.03em;
+}
+
+.character-card-body p:last-child,
+.place-card-body p:last-child {
+  color: var(--ink-soft);
+  line-height: 1.75;
+  font-size: 1.05rem;
+}
+
+.not-found .primary-button {
+  margin-top: 0.5rem;
 }
 
 /* Celular */
 
-@media (max-width: 600px) {
-  .chapter-cover {
-    min-height: 24rem;
-    background-position: center, left center;
+@media (max-width: 640px) {
+  .site-header {
+    padding: 0.8rem 1rem;
   }
 
-  .chapter-opening {
-    min-height: 55vh;
-    background-position: center, left center;
+  .site-header nav {
+    gap: 0.85rem;
+    font-size: 0.88rem;
   }
 
-  .story-header {
-    font-size: 0.9rem;
+  .reading-progress {
+    top: 3.3rem;
   }
 
-  .scene-link {
-    flex-wrap: wrap;
+  .scene-link img {
+    width: 5.5rem;
+  }
+
+  .character-card,
+  .place-card {
+    grid-template-columns: 1fr;
+  }
+
+  .character-card img {
+    min-height: 0;
+    aspect-ratio: 4 / 3;
+  }
+
+  .character-card-mystery {
+    min-height: 12rem;
+  }
+
+  .place-card img {
+    min-height: 0;
+    aspect-ratio: 16 / 10;
+  }
+
+  .hero-actions .primary-button,
+  .hero-actions .ghost-button {
+    width: 100%;
+    justify-content: center;
+    text-align: center;
   }
 }
