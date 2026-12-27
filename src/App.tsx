@@ -1,4 +1,7 @@
+
 import { useEffect, useState } from 'react'
+import cap1 from './Historia/Capitulo1/Cap1'
+import { cena01 } from './Historia/Capitulo1/Cenas/Cena01'
 import './App.css'
 
 const routes = {
@@ -26,6 +29,7 @@ function App() {
     }
   }, [])
 
+  // LEITOR DA CENA
   if (route === routes.scene) {
     return (
       <main className="story-page">
@@ -40,18 +44,52 @@ function App() {
         </header>
 
         <article className="story-reader">
-          <p className="eyebrow">Capítulo 01 · Cena 01</p>
-
-          <h1>O Despertar</h1>
-
-          <p className="reader-intro">
-            Caleb desperta em uma ilha sem se lembrar
-            do próprio passado.
+          <p className="eyebrow">
+            Capítulo {String(cap1.numero).padStart(2, '0')} · Cena 01
           </p>
 
-          <p className="reader-status">
-            Esta cena está em desenvolvimento.
-          </p>
+          <h1>{cena01.titulo}</h1>
+
+          <div className="reader-narrative">
+            {cena01.narrativa.map((paragrafo, index) => (
+              <p key={index}>{paragrafo}</p>
+            ))}
+          </div>
+
+          {cena01.video && (
+            <figure style={{ margin: '48px 0 32px' }}>
+              <video
+                controls
+                playsInline
+                preload="metadata"
+                style={{
+                  display: 'block',
+                  width: '100%',
+                  height: 'auto',
+                  borderRadius: '12px',
+                  background: '#050811',
+                }}
+              >
+                <source
+                  src={cena01.video.src}
+                  type="video/mp4"
+                />
+
+                Seu navegador não conseguiu reproduzir este vídeo.
+              </video>
+
+              <figcaption
+                style={{
+                  marginTop: '12px',
+                  textAlign: 'center',
+                  opacity: 0.7,
+                  fontSize: '0.9rem',
+                }}
+              >
+                {cena01.video.legenda}
+              </figcaption>
+            </figure>
+          )}
 
           <nav className="reader-navigation">
             <a className="secondary-button" href={routes.chapter}>
@@ -63,6 +101,7 @@ function App() {
     )
   }
 
+  // PÁGINA DO CAPÍTULO 1
   if (route === routes.chapter) {
     return (
       <main className="story-page">
@@ -76,12 +115,13 @@ function App() {
 
         <section className="chapter-opening">
           <div className="chapter-opening-content">
-            <p className="eyebrow">Capítulo 01</p>
-            <h1>O Despertar</h1>
-            <p>
-              Caleb desperta em uma ilha sem se lembrar
-              do próprio passado.
+            <p className="eyebrow">
+              Capítulo {String(cap1.numero).padStart(2, '0')}
             </p>
+
+            <h1>{cap1.titulo}</h1>
+
+            <p>{cap1.descricao}</p>
 
             <a className="primary-button" href={routes.scene}>
               Começar a leitura <span aria-hidden="true">→</span>
@@ -93,11 +133,21 @@ function App() {
           <p className="eyebrow">Neste capítulo</p>
           <h2>Cenas</h2>
 
-          <a className="scene-link" href={routes.scene}>
-            <span>Cena 01</span>
-            <strong>O Despertar</strong>
-            <span aria-hidden="true">→</span>
-          </a>
+          {cap1.cenas.map((cena, index) => (
+            <a
+              className="scene-link"
+              href={routes.scene}
+              key={cena.id}
+            >
+              <span>
+                Cena {String(index + 1).padStart(2, '0')}
+              </span>
+
+              <strong>{cena.titulo}</strong>
+
+              <span aria-hidden="true">→</span>
+            </a>
+          ))}
 
           <a className="secondary-button" href={routes.chapters}>
             ← Todos os capítulos
@@ -107,6 +157,7 @@ function App() {
     )
   }
 
+  // BIBLIOTECA DE CAPÍTULOS
   if (route === routes.chapters) {
     return (
       <main className="story-page">
@@ -120,19 +171,22 @@ function App() {
 
         <section className="chapter-library">
           <p className="eyebrow">Eryon Chronicles</p>
+
           <h1>A história</h1>
+
           <p className="library-description">
             Explore os capítulos da jornada.
           </p>
 
           <article className="chapter-cover">
             <div className="chapter-cover-content">
-              <p className="eyebrow">Capítulo 01</p>
-              <h2>O Despertar</h2>
-              <p>
-                Caleb desperta em uma ilha sem se lembrar
-                do próprio passado.
+              <p className="eyebrow">
+                Capítulo {String(cap1.numero).padStart(2, '0')}
               </p>
+
+              <h2>{cap1.titulo}</h2>
+
+              <p>{cap1.descricao}</p>
 
               <a className="primary-button" href={routes.chapter}>
                 Abrir capítulo <span aria-hidden="true">→</span>
@@ -144,6 +198,7 @@ function App() {
     )
   }
 
+  // PÁGINA INICIAL
   return (
     <main>
       <section className="hero" aria-label="Apresentação">
@@ -176,15 +231,17 @@ function App() {
 
       <section className="chapters" id="capitulos">
         <p className="eyebrow">A história</p>
+
         <h2>Capítulos</h2>
 
         <article className="chapter-card">
-          <p className="chapter-number">Capítulo 01</p>
-          <h3>O Despertar</h3>
-          <p>
-            Caleb desperta em uma ilha sem se lembrar
-            do próprio passado.
+          <p className="chapter-number">
+            Capítulo {String(cap1.numero).padStart(2, '0')}
           </p>
+
+          <h3>{cap1.titulo}</h3>
+
+          <p>{cap1.descricao}</p>
 
           <a className="primary-button" href={routes.chapter}>
             Abrir capítulo →
