@@ -1,40 +1,29 @@
-export type BlocoHistoria =
+
+export type BlocoCena =
   | {
-      tipo: 'narracao'
-      texto: string
+      tipo: "video";
+      src: string;
+      legenda?: string;
     }
   | {
-      tipo: 'dialogo'
-      personagem: string
-      texto: string
+      tipo: "narracao";
+      texto: string;
     }
   | {
-      tipo: 'pensamento'
-      personagem: string
-      texto: string
-    }
-  | {
-      tipo: 'imagem'
-      src: string
-      descricao: string
-    }
-  | {
-      tipo: 'video'
-      src: string
-      legenda?: string
-    }
+      tipo: "dialogo";
+      personagem: string;
+      texto: string;
+    };
 
 export interface Cena {
-  id: string
-  titulo: string
-  blocos: BlocoHistoria[]
+  id: string;
+  titulo: string;
+  blocos: BlocoCena[];
 }
 
 export interface Capitulo {
-  id: string
-  numero: number
-  titulo: string
-  descricao: string
-  capa?: string
-  cenas: Cena[]
+  id: string;
+  titulo: string;
+  descricao?: string;
+  cenas: Cena[];
 }
