@@ -1,13 +1,15 @@
-import type { Cena } from '../../tipos'
+
+import type { Cena } from "../../tipos";
 
 export const cena01: Cena = {
-  id: 'cena-01',
-  titulo: 'O Despertar',
+  id: "cena-01",
+  titulo: "O Despertar",
 
   blocos: [
     {
-      tipo: 'narracao',
-      texto: 'Em desenvolvimento.',
-    },
-  ],
-}
+      tipo: "video",
+      src: "https://github.com/malveiracaiodev/EryonChronicles/releases/download/Cap1/1cap1cena1video1.mp4",
+      legenda: "O despertar de Caleb."
+    }
+  ]
+};
