@@ -55,6 +55,18 @@ export const cena02: Cena = {
       poster: 'media/capitulo-01/cena-02-gen3-video4-poster.svg',
       legenda: 'O livro que destoava de todos.',
     },
+    {
+      tipo: 'texto',
+      paragrafos: [
+        `Ainda nos corredores do navio, a primeira porta se abriu com facilidade: um dormitório. Oito camas alinhadas com precisão militar. Lençóis esticados. Nenhuma marca de uso recente, nenhum sinal de pressa. Tudo perfeito demais. Caleb caminhou entre elas, observando. Nada. Nenhum remédio, nenhuma pista. Aquela organização impecável começava a incomodá-lo. Ele saiu e parou diante da segunda porta. Dessa vez, hesitou. Algo ali dentro parecia diferente. Mais pesado. Mesmo sem entender o porquê, seu corpo reagia àquela atmosfera. Ainda assim, ele a abriu. O impacto foi imediato: Armas. De todos os tipos. Espadas, lanças, lâminas curtas… todas polidas, afiadas, prontas para o combate. Dispostas com um cuidado cirúrgico, como se cada uma tivesse seu lugar exato. Ferramentas de manutenção estavam espalhadas ao redor, também organizadas. Aquilo não era um simples navio mercantil. Era um arsenal. O olhar de Caleb percorreu o ambiente até parar em uma mesa central. Sobre ela, repousava uma pequena caixa marcada com um símbolo medicinal conhecido. Ele se aproximou rapidamente e a abriu. Bandagens, frascos e instrumentos básicos. Um kit de primeiros socorros. Sem perder mais tempo, Caleb pegou o kit e saiu. Seus passos agora eram mais rápidos, mais firmes. Mas, ao atravessar o corredor de volta, ele teve a estranha sensação de que não estava sozinho. Como se algo o observasse diretamente das sombras. Ele ignorou. Por enquanto.`,
+      ],
+    },
+    {
+      tipo: 'video',
+      src: 'https://github.com/malveiracaiodev/EryonChronicles/releases/download/Cap1/1cap1cena2gen3video5.mp4',
+      poster: 'media/capitulo-01/cena-02-gen3-video5-poster.svg',
+      legenda: 'Não era um navio mercantil. Era um arsenal.',
+    },
   ],
 }
 
