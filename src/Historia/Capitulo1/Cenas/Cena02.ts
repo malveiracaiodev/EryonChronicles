@@ -43,6 +43,18 @@ export const cena02: Cena = {
       poster: 'media/capitulo-01/cena-02-gen3-video3-poster.svg',
       legenda: '— Você... não é um deles?',
     },
+    {
+      tipo: 'texto',
+      paragrafos: [
+        `A porta principal cedeu com um rangido baixo. Caleb entrou. O contraste foi imediato. Se do lado de fora o navio parecia abandonado e morto… ali dentro tudo estava em ordem. Limpo. Organizado de forma quase obsessiva. Como se alguém ainda cuidasse daquele lugar. Ou tivesse cuidado… até pouco tempo atrás. Ele avançou devagar, os olhos atentos a cada detalhe. Uma estante ocupava parte da parede, repleta de livros perfeitamente alinhados. Nenhum fora do lugar. Nenhum coberto de poeira. Exceto um. Um único livro destoava de todo o resto. Velho. Surrado. Desgastado pelo tempo. Caleb se aproximou. Hesitou por um segundo… e o pegou. Ao tocá-lo, uma sensação estranha percorreu seu corpo. Não era dor, nem calor. Era… familiaridade. Como se aquilo tivesse alguma ligação com o seu passado. Ele franziu a testa, confuso, mas não tinha tempo a perder. Guardou o livro junto ao corpo e continuou.`,
+      ],
+    },
+    {
+      tipo: 'video',
+      src: 'https://github.com/malveiracaiodev/EryonChronicles/releases/download/Cap1/1cap1cena2gen3video4.mp4',
+      poster: 'media/capitulo-01/cena-02-gen3-video4-poster.svg',
+      legenda: 'O livro que destoava de todos.',
+    },
   ],
 }
 
