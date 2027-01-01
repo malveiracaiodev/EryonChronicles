@@ -34,6 +34,12 @@ export const cena01: Cena = {
     {
       tipo: 'texto',
       paragrafos: [
+        `De repente, um calor percorreu sua mão esquerda. Caleb olhou e viu que ela ardia em chamas — um fogo azul profundo, vivo e pulsante. Seus olhos também brilhavam como as chamas, o estranho era que não o machucava. Pelo contrário, parecia parte de seu corpo, como se tivesse nascido com aquilo. O fogo refletia nas pedras quebradas, iluminando o cenário com uma luz sobrenatural. Caleb recuou, assustado, mas ao mesmo tempo sentiu uma estranha familiaridade.`,
+      ],
+    },
+    {
+      tipo: 'texto',
+      paragrafos: [
         `Intrigado, caminhou pelas ruas cobertas de raízes e destroços. Cada passo ecoava como se fosse o primeiro som em séculos. Ao chegar ao pé da montanha, notou que sua base era reta, como se o chão da cidade tivesse sido arrancado e empurrado para baixo por uma força colossal. Usando as vinhas que desciam pelas encostas, escalou até o topo.`,
       ],
     },
