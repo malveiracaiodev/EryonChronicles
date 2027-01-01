@@ -29,6 +29,17 @@ export const cena01: Cena = {
       tipo: 'texto',
       paragrafos: [
         `Intrigado, caminhou pelas ruas cobertas de raízes e destroços. Cada passo ecoava como se fosse o primeiro som em séculos. Ao chegar ao pé da montanha, notou que sua base era reta, como se o chão da cidade tivesse sido arrancado e empurrado para baixo por uma força colossal. Usando as vinhas que desciam pelas encostas, escalou até o topo.`,
+      ],
+    },
+    {
+      tipo: 'video',
+      src: 'https://github.com/malveiracaiodev/EryonChronicles/releases/download/Cap1/1cap1cena1gen3video2.mp4',
+      poster: 'media/capitulo-01/cena-01-gen3-video2-poster.svg',
+      legenda: 'A cidade dentro da cratera.',
+    },
+    {
+      tipo: 'texto',
+      paragrafos: [
         `Lá, o mundo se abriu diante de seus olhos: o oceano infinito se estendia até onde a vista alcançava. Ao olhar para trás, Caleb viu a cidade como uma imensa cratera redonda, separada do restante da terra. Um mundo dentro de outro mundo.`,
       ],
     },
