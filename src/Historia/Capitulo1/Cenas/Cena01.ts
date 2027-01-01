@@ -50,6 +50,12 @@ export const cena01: Cena = {
       ],
     },
     {
+      tipo: 'video',
+      src: 'https://github.com/malveiracaiodev/EryonChronicles/releases/download/Cap1/1cap1cena1gen3video4.mp4',
+      poster: 'media/capitulo-01/cena-01-gen3-video4-poster.svg',
+      legenda: 'A escalada pelas vinhas.',
+    },
+    {
       tipo: 'texto',
       paragrafos: [
         `Lá, o mundo se abriu diante de seus olhos: o oceano infinito se estendia até onde a vista alcançava. Ao olhar para trás, Caleb viu a cidade como uma imensa cratera redonda, separada do restante da terra. Um mundo dentro de outro mundo.`,
