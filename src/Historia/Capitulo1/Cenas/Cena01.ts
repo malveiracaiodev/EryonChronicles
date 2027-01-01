@@ -73,14 +73,15 @@ export const cena01: Cena = {
       tipo: 'texto',
       paragrafos: [
         `Mais a frente, ele vê um pequeno veleiro ainda boiando, o empurra para o mar e começa sua viagem.`,
-      ],
-    },
-    {
-      tipo: 'texto',
-      paragrafos: [
         `O veleiro começou a navegar. Ao olhar para o horizonte, Caleb viu uma tempestade massiva se aproximando. Ele não tinha nada a perder. Continuou em frente.`,
         `No oceano profundo, a tempestade desabou. As ondas ficaram mais fortes, mas o pequeno veleiro demonstrou uma resistência inacreditável, cortando a água firme, como se estivesse determinado a cumprir sua missão. A tempestade não dava trégua, mas Caleb recusava-se a recuar.`,
       ],
+    },
+    {
+      tipo: 'video',
+      src: 'https://github.com/malveiracaiodev/EryonChronicles/releases/download/Cap1/1cap1cena1gen3video6.mp4',
+      poster: 'media/capitulo-01/cena-01-gen3-video6-poster.svg',
+      legenda: 'O veleiro contra a tempestade.',
     },
     {
       tipo: 'texto',
