@@ -79,6 +79,18 @@ export const cena02: Cena = {
       poster: 'media/capitulo-01/cena-02-gen3-video6-poster.svg',
       legenda: 'Como se já tivesse feito aquilo centenas de vezes.',
     },
+    {
+      tipo: 'texto',
+      paragrafos: [
+        `O rapaz de uniforme azul se sentou e disse: — Me chamo Kylo Tsurugi. Caleb então respondeu: — Me chamo Caleb, e é tudo que me lembro. — Você não se lembra de nada? — Kylo perguntou. — Acordei há pouco numa ilha em ruínas, achei aquele veleiro e saí para o mar em busca de respostas... — Disse Caleb. — Que loucura, nesse mar existem monstros gigantescos, como você chegou no meio do oceano sem ser engolido? — Disse Kylo em tom de brincadeira. — Não faço ideia, mas preciso descobrir quem eu sou. — Respondeu Caleb risonho. Ficaram então um tempo para que Kylo recuperasse o fôlego.`,
+      ],
+    },
+    {
+      tipo: 'video',
+      src: 'https://github.com/malveiracaiodev/EryonChronicles/releases/download/Cap1/1cap1cena2gen3video7.mp4',
+      poster: 'media/capitulo-01/cena-02-gen3-video7-poster.svg',
+      legenda: '— Me chamo Kylo Tsurugi.',
+    },
   ],
 }
 
