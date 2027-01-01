@@ -95,5 +95,17 @@ export const cena01: Cena = {
       poster: 'media/capitulo-01/cena-01-gen3-video7-poster.svg',
       legenda: 'A sombra colossal no horizonte.',
     },
+    {
+      tipo: 'texto',
+      paragrafos: [
+        `Apreensivo, Caleb aproximou-se. Não havia sinal de movimento ou vida. Ele prendeu seu veleiro às correntes do grande navio e subiu a bordo.`,
+      ],
+    },
+    {
+      tipo: 'video',
+      src: 'https://github.com/malveiracaiodev/EryonChronicles/releases/download/Cap1/1cap1cena1gen3video8.mp4',
+      poster: 'media/capitulo-01/cena-01-gen3-video8-poster.svg',
+      legenda: 'Caleb sobe a bordo.',
+    },
   ],
 }
