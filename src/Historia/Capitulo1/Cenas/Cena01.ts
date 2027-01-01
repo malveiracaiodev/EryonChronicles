@@ -11,6 +11,17 @@ export const cena01: Cena = {
       tipo: 'texto',
       paragrafos: [
         `O silêncio era absoluto. Apenas o som distante do vento ecoava entre as ruínas. Caleb abriu os olhos lentamente, piscando contra a luz dourada do sol que atravessava as frestas das muralhas quebradas. O chão frio e coberto de poeira o recebia como se fosse parte dele. Por um instante, não soube se estava vivo ou sonhando.`,
+      ],
+    },
+    {
+      tipo: 'video',
+      src: 'https://github.com/malveiracaiodev/EryonChronicles/releases/download/Cap1/1cap1cena1video0.mp4',
+      poster: 'media/capitulo-01/cena-01-video0-poster.svg',
+      legenda: 'Caleb desperta nas ruínas.',
+    },
+    {
+      tipo: 'texto',
+      paragrafos: [
         `Com esforço, ergueu-se. Seus olhos vagaram pelo cenário: uma cidade esquecida, tomada por vinhas grossas que se entrelaçam nas paredes rachadas e nas torres desmoronadas. O tempo parecia ter parado ali. Nenhum som de passos, nenhum sinal de vida. Apenas abandono.`,
       ],
     },
