@@ -31,6 +31,18 @@ export const cena02: Cena = {
       poster: 'media/capitulo-01/cena-02-gen3-video2-poster.svg',
       legenda: 'A aura azul defende Caleb.',
     },
+    {
+      tipo: 'texto',
+      paragrafos: [
+        `— Você... não é um deles? — o rapaz perguntou, surpreendido pelas chamas azuis. — Não sei de quem você está falando, mas se continuar se mexendo, vai morrer — Caleb disse, receoso. — Fique quieto enquanto eu procuro alguma coisa para te ajudar. Mesmo sem conhecer o estranho, Caleb sentiu uma vontade inexplicável de ajudá-lo. Uma sensação de confiança que ele não sabia explicar.`,
+      ],
+    },
+    {
+      tipo: 'video',
+      src: 'https://github.com/malveiracaiodev/EryonChronicles/releases/download/Cap1/1cap1cena2gen3video3.mp4',
+      poster: 'media/capitulo-01/cena-02-gen3-video3-poster.svg',
+      legenda: '— Você... não é um deles?',
+    },
   ],
 }
 
