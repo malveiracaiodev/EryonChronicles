@@ -26,12 +26,6 @@ export const cena01: Cena = {
       ],
     },
     {
-      tipo: 'video',
-      src: 'https://github.com/malveiracaiodev/EryonChronicles/releases/download/Cap1/1cap1cena1video1.mp4',
-      poster: 'media/capitulo-01/cena-01-poster.svg',
-      legenda: 'A animação completa — O Despertar.',
-    },
-    {
       tipo: 'texto',
       paragrafos: [
         `Intrigado, caminhou pelas ruas cobertas de raízes e destroços. Cada passo ecoava como se fosse o primeiro som em séculos. Ao chegar ao pé da montanha, notou que sua base era reta, como se o chão da cidade tivesse sido arrancado e empurrado para baixo por uma força colossal. Usando as vinhas que desciam pelas encostas, escalou até o topo.`,
@@ -46,12 +40,6 @@ export const cena01: Cena = {
       ],
     },
     {
-      tipo: 'video',
-      src: 'https://github.com/malveiracaiodev/EryonChronicles/releases/download/Cap1/1cap1cena1video2.mp4',
-      poster: 'media/capitulo-01/cena-01-video2-poster.svg',
-      legenda: 'Os destroços e o símbolo.',
-    },
-    {
       tipo: 'texto',
       paragrafos: [
         `Mais a frente, ele vê um pequeno veleiro ainda boiando, o empurra para o mar e começa sua viagem.`,
@@ -63,12 +51,6 @@ export const cena01: Cena = {
         `O veleiro começou a navegar. Ao olhar para o horizonte, Caleb viu uma tempestade massiva se aproximando. Ele não tinha nada a perder. Continuou em frente.`,
         `No oceano profundo, a tempestade desabou. As ondas ficaram mais fortes, mas o pequeno veleiro demonstrou uma resistência inacreditável, cortando a água firme, como se estivesse determinado a cumprir sua missão. A tempestade não dava trégua, mas Caleb recusava-se a recuar.`,
       ],
-    },
-    {
-      tipo: 'video',
-      src: 'https://github.com/malveiracaiodev/EryonChronicles/releases/download/Cap1/1cap1cena1video3.mp4',
-      poster: 'media/capitulo-01/cena-01-video3-poster.svg',
-      legenda: 'A tempestade e a sombra no horizonte.',
     },
     {
       tipo: 'texto',
