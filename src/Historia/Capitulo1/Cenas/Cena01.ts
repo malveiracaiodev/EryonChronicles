@@ -89,5 +89,11 @@ export const cena01: Cena = {
         `Foi então que, através da cortina de chuva no horizonte, ele avistou uma sombra colossal no oceano. Um enorme navio de guerra, completamente imóvel, sendo apenas levado pela correnteza.`,
       ],
     },
+    {
+      tipo: 'video',
+      src: 'https://github.com/malveiracaiodev/EryonChronicles/releases/download/Cap1/1cap1cena1gen3video7.mp4',
+      poster: 'media/capitulo-01/cena-01-gen3-video7-poster.svg',
+      legenda: 'A sombra colossal no horizonte.',
+    },
   ],
 }
