@@ -67,6 +67,18 @@ export const cena02: Cena = {
       poster: 'media/capitulo-01/cena-02-gen3-video5-poster.svg',
       legenda: 'Não era um navio mercantil. Era um arsenal.',
     },
+    {
+      tipo: 'texto',
+      paragrafos: [
+        `Ao retornar ao convés, a tempestade ainda rugia violentamente ao redor do navio. O rapaz continuava caído no chão, imóvel, mas consciente. Esperando. Caleb se aproximou, ajoelhando-se ao lado dele. Sem dizer nada, começou a abrir o kit. Suas mãos se moviam com cuidado, quase que instintivamente, como se já tivesse feito aquilo centenas de vezes, mesmo sem memórias. O rapaz observava em silêncio, com os olhos semicerrados, mas atentos.`,
+      ],
+    },
+    {
+      tipo: 'video',
+      src: 'https://github.com/malveiracaiodev/EryonChronicles/releases/download/Cap1/1cap1cena2gen3video6.mp4',
+      poster: 'media/capitulo-01/cena-02-gen3-video6-poster.svg',
+      legenda: 'Como se já tivesse feito aquilo centenas de vezes.',
+    },
   ],
 }
 
