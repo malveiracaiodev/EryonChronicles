@@ -19,6 +19,18 @@ export const cena02: Cena = {
       poster: 'media/capitulo-01/cena-02-gen3-video1-poster.svg',
       legenda: '— Se queriam me matar, deviam ter mandado um esquadrão inteiro.',
     },
+    {
+      tipo: 'texto',
+      paragrafos: [
+        `O rapaz, mesmo ferido, não gostou muito da resposta que Caleb lhe deu e partiu para o ataque, mas antes mesmo de atingir Caleb com um golpe de espada, Caleb se envolveu com uma aura azul que o ajudou a se defender dos ataques da espada do rapaz.`,
+      ],
+    },
+    {
+      tipo: 'video',
+      src: 'https://github.com/malveiracaiodev/EryonChronicles/releases/download/Cap1/1cap1cena2gen3video2.mp4',
+      poster: 'media/capitulo-01/cena-02-gen3-video2-poster.svg',
+      legenda: 'A aura azul defende Caleb.',
+    },
   ],
 }
 
