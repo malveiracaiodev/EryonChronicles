@@ -38,6 +38,12 @@ export const cena01: Cena = {
       ],
     },
     {
+      tipo: 'video',
+      src: 'https://github.com/malveiracaiodev/EryonChronicles/releases/download/Cap1/1cap1cena1gen3video3.mp4',
+      poster: 'media/capitulo-01/cena-01-gen3-video3-poster.svg',
+      legenda: 'A chama azul desperta.',
+    },
+    {
       tipo: 'texto',
       paragrafos: [
         `Intrigado, caminhou pelas ruas cobertas de raízes e destroços. Cada passo ecoava como se fosse o primeiro som em séculos. Ao chegar ao pé da montanha, notou que sua base era reta, como se o chão da cidade tivesse sido arrancado e empurrado para baixo por uma força colossal. Usando as vinhas que desciam pelas encostas, escalou até o topo.`,
