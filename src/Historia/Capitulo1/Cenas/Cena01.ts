@@ -107,5 +107,17 @@ export const cena01: Cena = {
       poster: 'media/capitulo-01/cena-01-gen3-video8-poster.svg',
       legenda: 'Caleb sobe a bordo.',
     },
+    {
+      tipo: 'texto',
+      paragrafos: [
+        `O convés estava completamente abandonado, exceto por uma coisa: um corpo jogado ao chão, próximo ao mastro principal. Caleb caminhou até ali, mas seus olhos travaram no alto. Entalhado no mastro, estava o mesmo símbolo que encontrara nas ferragens da ilha onde acordou. — Não pode ser coincidência... — resmungou.`,
+      ],
+    },
+    {
+      tipo: 'video',
+      src: 'https://github.com/malveiracaiodev/EryonChronicles/releases/download/Cap1/1cap1cena1gen3video9.mp4',
+      poster: 'media/capitulo-01/cena-01-gen3-video9-poster.svg',
+      legenda: 'O mesmo símbolo no mastro.',
+    },
   ],
 }
